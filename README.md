@@ -67,6 +67,8 @@ npm run contrast     # cálculo de contraste de los tokens → informes/Contrast
 npm run test:all     # las tres anteriores
 npm run evidence     # vuelve a generar las capturas de evidencias/
 npm run test:report  # abre el informe HTML de Playwright
+npm run report       # regenera el informe PDF y DOCX (requiere pandoc)
+bash scripts/empaquetar.sh  # crea el ZIP de entrega en entregables/
 ```
 
 Los resultados detallados están en [`informes/Resultados_Pruebas.md`](informes/Resultados_Pruebas.md).
@@ -86,6 +88,14 @@ Los resultados detallados están en [`informes/Resultados_Pruebas.md`](informes/
 3. En una terminal, inicie el servidor: `npm start`
 4. En otra terminal, abra el túnel: `ngrok http 8080`
 5. Comparta la URL `https://….ngrok-free.app` (o similar) que muestra ngrok.
+
+Alternativa automatizada (deja ambos procesos en segundo plano, aunque se cierre la terminal):
+
+```bash
+bash scripts/desplegar.sh            # inicia servidor + túnel y muestra la URL pública
+node scripts/ngrok-evidence.js       # verifica la URL y genera las capturas de evidencia
+bash scripts/desplegar.sh detener    # detiene ambos procesos
+```
 
 **Importante:** el servidor local y el túnel deben permanecer abiertos durante toda la evaluación. Si se cierran, el enlace deja de funcionar; con el plan gratuito, la URL puede cambiar al reiniciar ngrok. El plan gratuito muestra una página de aviso de ngrok la primera vez que se visita el enlace: basta con pulsar «Visit Site».
 

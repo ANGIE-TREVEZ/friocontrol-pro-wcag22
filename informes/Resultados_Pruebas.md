@@ -23,7 +23,7 @@ Todos los datos de este documento provienen de ejecuciones reales y se pueden re
 | Contraste (`scripts/contrast.js`) | **58 de 58 combinaciones cumplen** (texto ≥ 4,5:1, componentes ≥ 3:1) |
 | Validación HTML | **5 de 5 páginas sin errores** |
 | Lighthouse (5 vistas) | Rendimiento 100 · Accesibilidad 100 · Buenas prácticas 100 · SEO 100 en las cinco vistas |
-| Capturas de evidencias | 7 pruebas de captura aprobadas, 38 capturas PNG generadas |
+| Capturas de evidencias | 7 pruebas de captura aprobadas; 36 capturas PNG en total (incluye 5 de resultados generadas con scripts/capture-extra.js) |
 
 ## Historial de ejecuciones y problemas corregidos
 
@@ -111,7 +111,7 @@ Informes HTML completos en `informes/lighthouse/`. Lighthouse 13 añade la categ
 
 ## Criterios comprobados manualmente
 
-1.3.3, 1.4.5, 2.2.1, 2.3.1, 2.4.5, 2.5.2, 3.1.2, 3.2.1, 3.2.4 y 3.2.6. La justificación de cada uno está en `Matriz_WCAG_22.md`. También se revisaron visualmente las 38 capturas en ambos temas, en móvil, en tablet y al 200 %.
+1.3.3, 1.4.5, 2.2.1, 2.3.1, 2.4.5, 2.5.2, 3.1.2, 3.2.1, 3.2.4 y 3.2.6. La justificación de cada uno está en `Matriz_WCAG_22.md`. También se revisaron visualmente las 36 capturas en ambos temas, en móvil, en tablet y al 200 %.
 
 ## Comprobaciones pendientes
 
