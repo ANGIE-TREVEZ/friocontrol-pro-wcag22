@@ -1,0 +1,29 @@
+# Dependencias
+node_modules/
+
+# Resultados temporales de pruebas (las evidencias finales se versionan en evidencias/ e informes/)
+test-results/
+playwright-report/
+blob-report/
+playwright/.cache/
+
+# Entregables generados fuera del control de versiones
+entregables/
+*.zip
+
+# Secretos y configuración local (nunca subir tokens)
+.env
+.env.*
+ngrok.yml
+*.pem
+*.key
+
+# Sistema / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.log
+
+# Lighthouse: se versionan los informes HTML; los JSON en bruto se regeneran
+informes/lighthouse/*.report.json

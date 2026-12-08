@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="es" data-protected>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Historial de servicios — FríoControl Pro</title>
+  <meta name="description" content="Historial de servicios técnicos de FríoControl Pro con búsqueda, filtros por estado y cambio de estado.">
+  <meta name="color-scheme" content="light dark">
+  <link rel="icon" href="assets/images/logo.svg" type="image/svg+xml">
+  <script src="assets/js/boot.js"></script>
+  <link rel="stylesheet" href="assets/css/tokens.css">
+  <link rel="stylesheet" href="assets/css/base.css">
+  <link rel="stylesheet" href="assets/css/layout.css">
+  <link rel="stylesheet" href="assets/css/components.css">
+  <script type="module" src="assets/js/page-historial.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#contenido">Saltar al contenido principal</a>
+
+  <header class="topbar">
+    <a class="brand" href="dashboard.html">
+      <img src="assets/images/logo.svg" alt="" width="36" height="36">
+      <span class="brand__name">FríoControl <span class="brand__accent">Pro</span></span><span class="sr-only">, ir al panel de control</span>
+    </a>
+    <button type="button" class="btn btn--secondary menu-toggle" aria-expanded="false" aria-controls="nav-principal">
+      <svg class="icon" aria-hidden="true" focusable="false"><use href="assets/icons/sprite.svg#i-menu"></use></svg><span data-label>Menú</span>
+    </button>
+    <div class="topbar__actions">
+      <p class="user-chip"><span class="avatar" aria-hidden="true">TD</span><span>Sesión: <strong data-user-name>Usuario</strong></span></p>
+      <button type="button" class="btn btn--secondary btn--sm theme-toggle" data-theme-toggle aria-pressed="false">
+        <svg class="icon icon-moon" aria-hidden="true" focusable="false"><use href="assets/icons/sprite.svg#i-moon"></use></svg><svg class="icon icon-sun" aria-hidden="true" focusable="false"><use href="assets/icons/sprite.svg#i-sun"></use></svg><span>Modo oscuro</span>
+      </button>
+      <button type="button" class="btn btn--ghost btn--sm" data-logout>
+        <svg class="icon" aria-hidden="true" focusable="false"><use href="assets/icons/sprite.svg#i-logout"></use></svg><span>Cerrar sesión</span>
+      </button>
+    </div>
+  </header>
+
+  <div class="app-body">
+    <nav id="nav-principal" class="sidebar" aria-labelledby="nav-titulo">
+      <p class="sidebar__title" id="nav-titulo">Menú principal</p>
+      <ul class="nav-list">
+        <li><a class="nav-link" href="dashboard.html"><svg class="icon" aria-hidden="true" focusable="false"><use href="assets/icons/sprite.svg#i-grid"></use></svg><span>Panel de control</span></a></li>
+        <li><a class="nav-link" href="clientes.html"><svg class="icon" aria-hidden="true" focusable="false"><use href="assets/icons/sprite.svg#i-users"></use></svg><span>Gestión de clientes</span></a></li>
+        <li><a class="nav-link" href="servicios.html"><svg class="icon" aria-hidden="true" focusable="false"><use href="assets/icons/sprite.svg#i-wrench"></use></svg><span>Registrar servicio</span></a></li>
+        <li><a class="nav-link" href="historial.html" aria-current="page"><svg class="icon" aria-hidden="true" focusable="false"><use href="assets/icons/sprite.svg#i-history"></use></svg><span>Historial de servicios</span></a></li>
+      </ul>
+      <p class="sidebar__note">Prototipo académico. Los datos son ficticios y se guardan sólo en este navegador.</p>
+    </nav>
+
+    <div class="app-main">
+      <main id="contenido" class="content" tabindex="-1">
+        <div class="page-header">
+          <div>
+            <h1>Historial de servicios</h1>
+            <p>Consulte, filtre y actualice las órdenes de servicio registradas.</p>
+          </div>
+          <a class="btn btn--primary" href="servicios.html"><svg class="icon" aria-hidden="true" focusable="false"><use href="assets/icons/sprite.svg#i-plus"></use></svg><span>Registrar servicio</span></a>
+        </div>
+
+        <div id="avisos" role="status"></div>
+
+        <section class="card" aria-labelledby="listado-titulo">
+          <h2 id="listado-titulo">Órdenes de servicio</h2>
+          <div class="toolbar" role="search" aria-label="Servicios">
+            <div class="field">
+              <label for="buscar-servicio">Buscar servicios</label>
+              <p class="hint" id="buscar-servicio-ayuda">Por código, cliente, equipo, marca, modelo o falla.</p>
+              <input class="input" type="search" id="buscar-servicio" aria-describedby="buscar-servicio-ayuda" autocomplete="off">
+            </div>
+            <div class="field">
+              <label for="filtro-estado">Filtrar por estado</label>
+              <select class="select" id="filtro-estado">
+                <option value="">Todos los estados</option>
+                <option value="pendiente">Pendiente</option>
+                <option value="en_proceso">En proceso</option>
+                <option value="completado">Completado</option>
+                <option value="cancelado">Cancelado</option>
+              </select>
+            </div>
+          </div>
+          <div class="btn-row" style="margin-bottom:var(--space-3)">
+            <button type="button" class="btn btn--secondary btn--sm" id="limpiar-filtros">Limpiar filtros</button>
+          </div>
+          <p class="result-count" id="servicios-conteo" role="status"></p>
+          <div id="servicios-resultados" class="results"></div>
+        </section>
+
+        <dialog class="modal modal--wide" id="dialogo-detalle" aria-labelledby="detalle-titulo">
+          <div class="modal__header">
+            <h2 id="detalle-titulo">Detalle del servicio <span data-codigo></span></h2>
+            <button type="button" class="btn btn--ghost btn--sm" data-close><svg class="icon" aria-hidden="true" focusable="false"><use href="assets/icons/sprite.svg#i-x"></use></svg><span class="sr-only">Cerrar detalle</span></button>
+          </div>
+          <div class="modal__body">
+            <dl class="detail-list" id="detalle-datos"></dl>
+            <form id="form-estado" class="form" novalidate>
+              <div class="field">
+                <label for="detalle-estado">Cambiar estado del servicio</label>
+                <p class="hint" id="detalle-estado-ayuda">Seleccione el nuevo estado y pulse «Guardar estado».</p>
+                <select class="select" id="detalle-estado" name="estado" aria-describedby="detalle-estado-ayuda">
+                  <option value="pendiente">Pendiente</option>
+                  <option value="en_proceso">En proceso</option>
+                  <option value="completado">Completado</option>
+                  <option value="cancelado">Cancelado</option>
+                </select>
+                <p class="field-error" id="detalle-estado-error" hidden></p>
+              </div>
+            </form>
+          </div>
+          <div class="modal__footer">
+            <button type="button" class="btn btn--secondary" data-close>Cerrar</button>
+            <button type="submit" class="btn btn--primary" form="form-estado"><svg class="icon" aria-hidden="true" focusable="false"><use href="assets/icons/sprite.svg#i-check"></use></svg><span>Guardar estado</span></button>
+          </div>
+        </dialog>
+      </main>
+      <footer class="app-footer">
+        <p>FríoControl Pro · Prototipo académico — Interacción Humano-Computador, Actividad 7 · Datos ficticios</p>
+      </footer>
+    </div>
+  </div>
+</body>
+</html>

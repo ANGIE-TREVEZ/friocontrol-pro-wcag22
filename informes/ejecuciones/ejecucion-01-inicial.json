@@ -1,0 +1,2460 @@
+{
+  "config": {
+    "argv": [
+      "/home/mosan/.nvm/versions/node/v22.16.0/bin/node",
+      "/home/mosan/Escritorio/friocontrol-pro-wcag22/node_modules/.bin/playwright",
+      "test",
+      "--project=chromium"
+    ],
+    "configFile": "/home/mosan/Escritorio/friocontrol-pro-wcag22/playwright.config.js",
+    "rootDir": "/home/mosan/Escritorio/friocontrol-pro-wcag22/tests",
+    "failOnFlakyTests": false,
+    "forbidOnly": false,
+    "fullyParallel": true,
+    "globalSetup": null,
+    "globalTeardown": null,
+    "globalTimeout": 0,
+    "grep": {},
+    "grepInvert": null,
+    "maxFailures": 0,
+    "metadata": {
+      "actualWorkers": 8
+    },
+    "preserveOutput": "always",
+    "projects": [
+      {
+        "outputDir": "/home/mosan/Escritorio/friocontrol-pro-wcag22/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 8
+        },
+        "id": "chromium",
+        "name": "chromium",
+        "testDir": "/home/mosan/Escritorio/friocontrol-pro-wcag22/tests",
+        "testIgnore": [
+          "/evidence\\.spec\\.js/"
+        ],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 30000
+      },
+      {
+        "outputDir": "/home/mosan/Escritorio/friocontrol-pro-wcag22/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 8
+        },
+        "id": "evidence",
+        "name": "evidence",
+        "testDir": "/home/mosan/Escritorio/friocontrol-pro-wcag22/tests",
+        "testIgnore": [],
+        "testMatch": [
+          "/evidence\\.spec\\.js/"
+        ],
+        "timeout": 30000
+      }
+    ],
+    "filteredProjects": [
+      {
+        "grep": {},
+        "grepInvert": null,
+        "outputDir": "/home/mosan/Escritorio/friocontrol-pro-wcag22/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 8
+        },
+        "name": "chromium",
+        "testDir": "/home/mosan/Escritorio/friocontrol-pro-wcag22/tests",
+        "snapshotDir": "/home/mosan/Escritorio/friocontrol-pro-wcag22/tests",
+        "testIgnore": {},
+        "testMatch": "**/*.@(spec|test).?(c|m)[jt]s?(x)",
+        "timeout": 30000,
+        "use": {
+          "baseURL": "http://127.0.0.1:8080",
+          "locale": "es-ES",
+          "trace": "retain-on-failure",
+          "screenshot": "only-on-failure",
+          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.8154.6 Safari/537.36",
+          "viewport": {
+            "width": 1440,
+            "height": 900
+          },
+          "screen": {
+            "width": 1920,
+            "height": 1080
+          },
+          "deviceScaleFactor": 1,
+          "isMobile": false,
+          "hasTouch": false,
+          "defaultBrowserType": "chromium"
+        },
+        "dependencies": [],
+        "ignoreSnapshots": false,
+        "__projectId": "chromium"
+      }
+    ],
+    "quiet": false,
+    "reporter": [
+      [
+        "list",
+        null
+      ],
+      [
+        "html",
+        {
+          "outputFolder": "playwright-report",
+          "open": "never"
+        }
+      ],
+      [
+        "json",
+        {
+          "outputFile": "test-results/resultados.json"
+        }
+      ]
+    ],
+    "reportSlowTests": {
+      "max": 5,
+      "threshold": 300000
+    },
+    "shard": null,
+    "tags": [],
+    "updateSnapshots": "default",
+    "updateSourceMethod": "patch",
+    "version": "1.65.2",
+    "workers": 8,
+    "webServer": {
+      "command": "node scripts/serve.js",
+      "url": "http://127.0.0.1:8080/",
+      "reuseExistingServer": true,
+      "timeout": 15000
+    }
+  },
+  "suites": [
+    {
+      "title": "a11y.spec.js",
+      "file": "a11y.spec.js",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "26 · contraste de los tokens en ambos temas (cálculo WCAG)",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 5,
+                  "parallelIndex": 5,
+                  "status": "passed",
+                  "duration": 5,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-08T05:36:43.590Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "2629bfe6b43df460208f-6388cc32855883ca1bc2",
+          "file": "a11y.spec.js",
+          "line": 110,
+          "column": 1
+        },
+        {
+          "title": "26 · axe color-contrast sobre todas las vistas renderizadas [light]",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 5,
+                  "parallelIndex": 5,
+                  "status": "passed",
+                  "duration": 4213,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-08T05:36:43.611Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "2629bfe6b43df460208f-d23ea49b5519cdcdb821",
+          "file": "a11y.spec.js",
+          "line": 119,
+          "column": 3
+        },
+        {
+          "title": "26 · axe color-contrast sobre todas las vistas renderizadas [dark]",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 4,
+                  "parallelIndex": 4,
+                  "status": "passed",
+                  "duration": 4059,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-08T05:36:45.073Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "2629bfe6b43df460208f-46433043f94e956dea7d",
+          "file": "a11y.spec.js",
+          "line": 119,
+          "column": 3
+        }
+      ],
+      "suites": [
+        {
+          "title": "axe-core · tema claro",
+          "file": "a11y.spec.js",
+          "line": 29,
+          "column": 8,
+          "specs": [
+            {
+              "title": "25 · inicio de sesión (inicial y con errores) [light]",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 2058,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-08T05:36:40.372Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "2629bfe6b43df460208f-1e6102a4b08032751c31",
+              "file": "a11y.spec.js",
+              "line": 34,
+              "column": 5
+            },
+            {
+              "title": "25 · panel de control [light]",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 1,
+                      "parallelIndex": 1,
+                      "status": "passed",
+                      "duration": 2340,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-08T05:36:40.541Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "2629bfe6b43df460208f-f1cfb8844c6ebeef64f7",
+              "file": "a11y.spec.js",
+              "line": 42,
+              "column": 5
+            },
+            {
+              "title": "25 · clientes: listado, errores, éxito, sin resultados y diálogo [light]",
+              "ok": false,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 2,
+                      "parallelIndex": 2,
+                      "status": "failed",
+                      "duration": 9146,
+                      "error": {
+                        "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: locator('.notice--success')\nExpected: visible\nTimeout: 5000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"toBeVisible\" locator('.notice--success') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for locator('.notice--success')\u001b[22m\n",
+                        "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: locator('.notice--success')\nExpected: visible\nTimeout: 5000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"toBeVisible\" locator('.notice--success') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for locator('.notice--success')\u001b[22m\n\n    at /home/mosan/Escritorio/friocontrol-pro-wcag22/tests/a11y.spec.js:59:54",
+                        "location": {
+                          "file": "/home/mosan/Escritorio/friocontrol-pro-wcag22/tests/a11y.spec.js",
+                          "column": 54,
+                          "line": 59
+                        },
+                        "snippet": " \u001b[90m 57 |\u001b[39m       \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByLabel(\u001b[32m'Dirección'\u001b[39m)\u001b[33m.\u001b[39mfill(\u001b[32m'Calle Los Pinos 77'\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 58 |\u001b[39m       \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByRole(\u001b[32m'button'\u001b[39m\u001b[33m,\u001b[39m { name\u001b[33m:\u001b[39m \u001b[32m'Registrar cliente'\u001b[39m })\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 59 |\u001b[39m       \u001b[36mawait\u001b[39m expect(page\u001b[33m.\u001b[39mlocator(\u001b[32m'.notice--success'\u001b[39m))\u001b[33m.\u001b[39mtoBeVisible()\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                                                      \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 60 |\u001b[39m       \u001b[36mawait\u001b[39m audit(page\u001b[33m,\u001b[39m \u001b[32m`clientes-exito-${theme}`\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 61 |\u001b[39m       \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByRole(\u001b[32m'searchbox'\u001b[39m\u001b[33m,\u001b[39m { name\u001b[33m:\u001b[39m \u001b[32m'Buscar clientes'\u001b[39m })\u001b[33m.\u001b[39mfill(\u001b[32m'zzzz'\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 62 |\u001b[39m       \u001b[36mawait\u001b[39m audit(page\u001b[33m,\u001b[39m \u001b[32m`clientes-sin-resultados-${theme}`\u001b[39m)\u001b[33m;\u001b[39m"
+                      },
+                      "errors": [
+                        {
+                          "location": {
+                            "file": "/home/mosan/Escritorio/friocontrol-pro-wcag22/tests/a11y.spec.js",
+                            "column": 54,
+                            "line": 59
+                          },
+                          "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: locator('.notice--success')\nExpected: visible\nTimeout: 5000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"toBeVisible\" locator('.notice--success') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for locator('.notice--success')\u001b[22m\n\n\n  57 |       await page.getByLabel('Dirección').fill('Calle Los Pinos 77');\n  58 |       await page.getByRole('button', { name: 'Registrar cliente' }).click();\n> 59 |       await expect(page.locator('.notice--success')).toBeVisible();\n     |                                                      ^\n  60 |       await audit(page, `clientes-exito-${theme}`);\n  61 |       await page.getByRole('searchbox', { name: 'Buscar clientes' }).fill('zzzz');\n  62 |       await audit(page, `clientes-sin-resultados-${theme}`);\n    at /home/mosan/Escritorio/friocontrol-pro-wcag22/tests/a11y.spec.js:59:54"
+                        }
+                      ],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-08T05:36:40.426Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "/home/mosan/Escritorio/friocontrol-pro-wcag22/test-results/a11y-axe-core-·-tema-claro-98105-resultados-y-diálogo-light--chromium/test-failed-1.png"
+                        },
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "/home/mosan/Escritorio/friocontrol-pro-wcag22/test-results/a11y-axe-core-·-tema-claro-98105-resultados-y-diálogo-light--chromium/error-context.md"
+                        },
+                        {
+                          "name": "trace",
+                          "contentType": "application/zip",
+                          "path": "/home/mosan/Escritorio/friocontrol-pro-wcag22/test-results/a11y-axe-core-·-tema-claro-98105-resultados-y-diálogo-light--chromium/trace.zip"
+                        }
+                      ],
+                      "errorLocation": {
+                        "file": "/home/mosan/Escritorio/friocontrol-pro-wcag22/tests/a11y.spec.js",
+                        "column": 54,
+                        "line": 59
+                      }
+                    }
+                  ],
+                  "status": "unexpected"
+                }
+              ],
+              "id": "2629bfe6b43df460208f-f6d0c9a0c1f6fe6e4634",
+              "file": "a11y.spec.js",
+              "line": 48,
+              "column": 5
+            },
+            {
+              "title": "25 · servicios: formulario, errores y registro correcto [light]",
+              "ok": false,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 3,
+                      "parallelIndex": 3,
+                      "status": "failed",
+                      "duration": 4155,
+                      "error": {
+                        "message": "Error: locator.check: Clicking the checkbox did not change its state\nCall log:\n\u001b[2m  - waiting for getByRole('radio', { name: 'Instalación' })\u001b[22m\n\u001b[2m    - locator resolved to <input type=\"radio\" name=\"tipoServicio\" value=\"instalacion\" aria-invalid=\"true\"/>\u001b[22m\n\u001b[2m  - attempting click action\u001b[22m\n\u001b[2m    - waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m    - element is visible, enabled and stable\u001b[22m\n\u001b[2m    - scrolling into view if needed\u001b[22m\n\u001b[2m    - done scrolling\u001b[22m\n\u001b[2m    - performing click action\u001b[22m\n\u001b[2m    - click action done\u001b[22m\n\u001b[2m    - waiting for scheduled navigations to finish\u001b[22m\n\u001b[2m    - navigations have finished\u001b[22m\n",
+                        "stack": "Error: locator.check: Clicking the checkbox did not change its state\nCall log:\n\u001b[2m  - waiting for getByRole('radio', { name: 'Instalación' })\u001b[22m\n\u001b[2m    - locator resolved to <input type=\"radio\" name=\"tipoServicio\" value=\"instalacion\" aria-invalid=\"true\"/>\u001b[22m\n\u001b[2m  - attempting click action\u001b[22m\n\u001b[2m    - waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m    - element is visible, enabled and stable\u001b[22m\n\u001b[2m    - scrolling into view if needed\u001b[22m\n\u001b[2m    - done scrolling\u001b[22m\n\u001b[2m    - performing click action\u001b[22m\n\u001b[2m    - click action done\u001b[22m\n\u001b[2m    - waiting for scheduled navigations to finish\u001b[22m\n\u001b[2m    - navigations have finished\u001b[22m\n\n    at /home/mosan/Escritorio/friocontrol-pro-wcag22/tests/a11y.spec.js:80:62",
+                        "location": {
+                          "file": "/home/mosan/Escritorio/friocontrol-pro-wcag22/tests/a11y.spec.js",
+                          "column": 62,
+                          "line": 80
+                        },
+                        "snippet": " \u001b[90m 78 |\u001b[39m       \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByLabel(\u001b[32m'Modelo'\u001b[39m)\u001b[33m.\u001b[39mfill(\u001b[32m'EFC-300'\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 79 |\u001b[39m       \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByLabel(\u001b[32m'Descripción de la falla'\u001b[39m)\u001b[33m.\u001b[39mfill(\u001b[32m'No mantiene la temperatura adecuada.'\u001b[39m)\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 80 |\u001b[39m       \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByRole(\u001b[32m'radio'\u001b[39m\u001b[33m,\u001b[39m { name\u001b[33m:\u001b[39m \u001b[32m'Instalación'\u001b[39m })\u001b[33m.\u001b[39mcheck()\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                                                              \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 81 |\u001b[39m       \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByRole(\u001b[32m'button'\u001b[39m\u001b[33m,\u001b[39m { name\u001b[33m:\u001b[39m \u001b[32m'Registrar servicio'\u001b[39m })\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\n \u001b[90m 82 |\u001b[39m       \u001b[36mawait\u001b[39m expect(page\u001b[33m.\u001b[39mlocator(\u001b[32m'.notice--success'\u001b[39m))\u001b[33m.\u001b[39mtoBeVisible()\u001b[33m;\u001b[39m\n \u001b[90m 83 |\u001b[39m       \u001b[36mawait\u001b[39m audit(page\u001b[33m,\u001b[39m \u001b[32m`servicios-exito-${theme}`\u001b[39m)\u001b[33m;\u001b[39m"
+                      },
+                      "errors": [
+                        {
+                          "location": {
+                            "file": "/home/mosan/Escritorio/friocontrol-pro-wcag22/tests/a11y.spec.js",
+                            "column": 62,
+                            "line": 80
+                          },
+                          "message": "Error: locator.check: Clicking the checkbox did not change its state\nCall log:\n\u001b[2m  - waiting for getByRole('radio', { name: 'Instalación' })\u001b[22m\n\u001b[2m    - locator resolved to <input type=\"radio\" name=\"tipoServicio\" value=\"instalacion\" aria-invalid=\"true\"/>\u001b[22m\n\u001b[2m  - attempting click action\u001b[22m\n\u001b[2m    - waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m    - element is visible, enabled and stable\u001b[22m\n\u001b[2m    - scrolling into view if needed\u001b[22m\n\u001b[2m    - done scrolling\u001b[22m\n\u001b[2m    - performing click action\u001b[22m\n\u001b[2m    - click action done\u001b[22m\n\u001b[2m    - waiting for scheduled navigations to finish\u001b[22m\n\u001b[2m    - navigations have finished\u001b[22m\n\n\n  78 |       await page.getByLabel('Modelo').fill('EFC-300');\n  79 |       await page.getByLabel('Descripción de la falla').fill('No mantiene la temperatura adecuada.');\n> 80 |       await page.getByRole('radio', { name: 'Instalación' }).check();\n     |                                                              ^\n  81 |       await page.getByRole('button', { name: 'Registrar servicio' }).click();\n  82 |       await expect(page.locator('.notice--success')).toBeVisible();\n  83 |       await audit(page, `servicios-exito-${theme}`);\n    at /home/mosan/Escritorio/friocontrol-pro-wcag22/tests/a11y.spec.js:80:62"
+                        }
+                      ],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-08T05:36:40.445Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "/home/mosan/Escritorio/friocontrol-pro-wcag22/test-results/a11y-axe-core-·-tema-claro-c8ab2--y-registro-correcto-light--chromium/test-failed-1.png"
+                        },
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "/home/mosan/Escritorio/friocontrol-pro-wcag22/test-results/a11y-axe-core-·-tema-claro-c8ab2--y-registro-correcto-light--chromium/error-context.md"
+                        },
+                        {
+                          "name": "trace",
+                          "contentType": "application/zip",
+                          "path": "/home/mosan/Escritorio/friocontrol-pro-wcag22/test-results/a11y-axe-core-·-tema-claro-c8ab2--y-registro-correcto-light--chromium/trace.zip"
+                        }
+                      ],
+                      "errorLocation": {
+                        "file": "/home/mosan/Escritorio/friocontrol-pro-wcag22/tests/a11y.spec.js",
+                        "column": 62,
+                        "line": 80
+                      }
+                    }
+                  ],
+                  "status": "unexpected"
+                }
+              ],
+              "id": "2629bfe6b43df460208f-6ad03c30621c0bc1797e",
+              "file": "a11y.spec.js",
+              "line": 69,
+              "column": 5
+            },
+            {
+              "title": "25 · historial: listado, filtro vacío y diálogo de detalle [light]",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 4,
+                      "parallelIndex": 4,
+                      "status": "passed",
+                      "duration": 4508,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-08T05:36:40.436Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "2629bfe6b43df460208f-f5dabe6063d27cff6895",
+              "file": "a11y.spec.js",
+              "line": 86,
+              "column": 5
+            },
+            {
+              "title": "25 · vista móvil con menú abierto (375 px) [light]",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 5,
+                      "parallelIndex": 5,
+                      "status": "passed",
+                      "duration": 2975,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-08T05:36:40.474Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "2629bfe6b43df460208f-1dd460228db02fe07184",
+              "file": "a11y.spec.js",
+              "line": 99,
+              "column": 5
+            }
+          ]
+        },
+        {
+          "title": "axe-core · tema oscuro",
+          "file": "a11y.spec.js",
+          "line": 29,
+          "column": 8,
+          "specs": [
+            {
+              "title": "25 · inicio de sesión (inicial y con errores) [dark]",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 6,
+                      "parallelIndex": 6,
+                      "status": "passed",
+                      "duration": 2070,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-08T05:36:40.389Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "2629bfe6b43df460208f-d9bb53ea52772ce869a2",
+              "file": "a11y.spec.js",
+              "line": 34,
+              "column": 5
+            },
+            {
+              "title": "25 · panel de control [dark]",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 7,
+                      "parallelIndex": 7,
+                      "status": "passed",
+                      "duration": 2479,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-08T05:36:40.399Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "2629bfe6b43df460208f-b56fa55b6c8de8a9c4cf",
+              "file": "a11y.spec.js",
+              "line": 42,
+              "column": 5
+            },
+            {
+              "title": "25 · clientes: listado, errores, éxito, sin resultados y diálogo [dark]",
+              "ok": false,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "failed",
+                      "duration": 9073,
+                      "error": {
+                        "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: locator('.notice--success')\nExpected: visible\nTimeout: 5000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"toBeVisible\" locator('.notice--success') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for locator('.notice--success')\u001b[22m\n",
+                        "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: locator('.notice--success')\nExpected: visible\nTimeout: 5000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"toBeVisible\" locator('.notice--success') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for locator('.notice--success')\u001b[22m\n\n    at /home/mosan/Escritorio/friocontrol-pro-wcag22/tests/a11y.spec.js:59:54",
+                        "location": {
+                          "file": "/home/mosan/Escritorio/friocontrol-pro-wcag22/tests/a11y.spec.js",
+                          "column": 54,
+                          "line": 59
+                        },
+                        "snippet": " \u001b[90m 57 |\u001b[39m       \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByLabel(\u001b[32m'Dirección'\u001b[39m)\u001b[33m.\u001b[39mfill(\u001b[32m'Calle Los Pinos 77'\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 58 |\u001b[39m       \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByRole(\u001b[32m'button'\u001b[39m\u001b[33m,\u001b[39m { name\u001b[33m:\u001b[39m \u001b[32m'Registrar cliente'\u001b[39m })\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 59 |\u001b[39m       \u001b[36mawait\u001b[39m expect(page\u001b[33m.\u001b[39mlocator(\u001b[32m'.notice--success'\u001b[39m))\u001b[33m.\u001b[39mtoBeVisible()\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                                                      \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 60 |\u001b[39m       \u001b[36mawait\u001b[39m audit(page\u001b[33m,\u001b[39m \u001b[32m`clientes-exito-${theme}`\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 61 |\u001b[39m       \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByRole(\u001b[32m'searchbox'\u001b[39m\u001b[33m,\u001b[39m { name\u001b[33m:\u001b[39m \u001b[32m'Buscar clientes'\u001b[39m })\u001b[33m.\u001b[39mfill(\u001b[32m'zzzz'\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 62 |\u001b[39m       \u001b[36mawait\u001b[39m audit(page\u001b[33m,\u001b[39m \u001b[32m`clientes-sin-resultados-${theme}`\u001b[39m)\u001b[33m;\u001b[39m"
+                      },
+                      "errors": [
+                        {
+                          "location": {
+                            "file": "/home/mosan/Escritorio/friocontrol-pro-wcag22/tests/a11y.spec.js",
+                            "column": 54,
+                            "line": 59
+                          },
+                          "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: locator('.notice--success')\nExpected: visible\nTimeout: 5000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"toBeVisible\" locator('.notice--success') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for locator('.notice--success')\u001b[22m\n\n\n  57 |       await page.getByLabel('Dirección').fill('Calle Los Pinos 77');\n  58 |       await page.getByRole('button', { name: 'Registrar cliente' }).click();\n> 59 |       await expect(page.locator('.notice--success')).toBeVisible();\n     |                                                      ^\n  60 |       await audit(page, `clientes-exito-${theme}`);\n  61 |       await page.getByRole('searchbox', { name: 'Buscar clientes' }).fill('zzzz');\n  62 |       await audit(page, `clientes-sin-resultados-${theme}`);\n    at /home/mosan/Escritorio/friocontrol-pro-wcag22/tests/a11y.spec.js:59:54"
+                        }
+                      ],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-08T05:36:42.527Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "/home/mosan/Escritorio/friocontrol-pro-wcag22/test-results/a11y-axe-core-·-tema-oscur-7ef05--resultados-y-diálogo-dark--chromium/test-failed-1.png"
+                        },
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "/home/mosan/Escritorio/friocontrol-pro-wcag22/test-results/a11y-axe-core-·-tema-oscur-7ef05--resultados-y-diálogo-dark--chromium/error-context.md"
+                        },
+                        {
+                          "name": "trace",
+                          "contentType": "application/zip",
+                          "path": "/home/mosan/Escritorio/friocontrol-pro-wcag22/test-results/a11y-axe-core-·-tema-oscur-7ef05--resultados-y-diálogo-dark--chromium/trace.zip"
+                        }
+                      ],
+                      "errorLocation": {
+                        "file": "/home/mosan/Escritorio/friocontrol-pro-wcag22/tests/a11y.spec.js",
+                        "column": 54,
+                        "line": 59
+                      }
+                    }
+                  ],
+                  "status": "unexpected"
+                }
+              ],
+              "id": "2629bfe6b43df460208f-3935fdacce84586fee83",
+              "file": "a11y.spec.js",
+              "line": 48,
+              "column": 5
+            },
+            {
+              "title": "25 · servicios: formulario, errores y registro correcto [dark]",
+              "ok": false,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 6,
+                      "parallelIndex": 6,
+                      "status": "failed",
+                      "duration": 3977,
+                      "error": {
+                        "message": "Error: locator.check: Clicking the checkbox did not change its state\nCall log:\n\u001b[2m  - waiting for getByRole('radio', { name: 'Instalación' })\u001b[22m\n\u001b[2m    - locator resolved to <input type=\"radio\" name=\"tipoServicio\" value=\"instalacion\" aria-invalid=\"true\"/>\u001b[22m\n\u001b[2m  - attempting click action\u001b[22m\n\u001b[2m    - waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m    - element is visible, enabled and stable\u001b[22m\n\u001b[2m    - scrolling into view if needed\u001b[22m\n\u001b[2m    - done scrolling\u001b[22m\n\u001b[2m    - performing click action\u001b[22m\n\u001b[2m    - click action done\u001b[22m\n\u001b[2m    - waiting for scheduled navigations to finish\u001b[22m\n\u001b[2m    - navigations have finished\u001b[22m\n",
+                        "stack": "Error: locator.check: Clicking the checkbox did not change its state\nCall log:\n\u001b[2m  - waiting for getByRole('radio', { name: 'Instalación' })\u001b[22m\n\u001b[2m    - locator resolved to <input type=\"radio\" name=\"tipoServicio\" value=\"instalacion\" aria-invalid=\"true\"/>\u001b[22m\n\u001b[2m  - attempting click action\u001b[22m\n\u001b[2m    - waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m    - element is visible, enabled and stable\u001b[22m\n\u001b[2m    - scrolling into view if needed\u001b[22m\n\u001b[2m    - done scrolling\u001b[22m\n\u001b[2m    - performing click action\u001b[22m\n\u001b[2m    - click action done\u001b[22m\n\u001b[2m    - waiting for scheduled navigations to finish\u001b[22m\n\u001b[2m    - navigations have finished\u001b[22m\n\n    at /home/mosan/Escritorio/friocontrol-pro-wcag22/tests/a11y.spec.js:80:62",
+                        "location": {
+                          "file": "/home/mosan/Escritorio/friocontrol-pro-wcag22/tests/a11y.spec.js",
+                          "column": 62,
+                          "line": 80
+                        },
+                        "snippet": " \u001b[90m 78 |\u001b[39m       \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByLabel(\u001b[32m'Modelo'\u001b[39m)\u001b[33m.\u001b[39mfill(\u001b[32m'EFC-300'\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 79 |\u001b[39m       \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByLabel(\u001b[32m'Descripción de la falla'\u001b[39m)\u001b[33m.\u001b[39mfill(\u001b[32m'No mantiene la temperatura adecuada.'\u001b[39m)\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 80 |\u001b[39m       \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByRole(\u001b[32m'radio'\u001b[39m\u001b[33m,\u001b[39m { name\u001b[33m:\u001b[39m \u001b[32m'Instalación'\u001b[39m })\u001b[33m.\u001b[39mcheck()\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                                                              \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 81 |\u001b[39m       \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByRole(\u001b[32m'button'\u001b[39m\u001b[33m,\u001b[39m { name\u001b[33m:\u001b[39m \u001b[32m'Registrar servicio'\u001b[39m })\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\n \u001b[90m 82 |\u001b[39m       \u001b[36mawait\u001b[39m expect(page\u001b[33m.\u001b[39mlocator(\u001b[32m'.notice--success'\u001b[39m))\u001b[33m.\u001b[39mtoBeVisible()\u001b[33m;\u001b[39m\n \u001b[90m 83 |\u001b[39m       \u001b[36mawait\u001b[39m audit(page\u001b[33m,\u001b[39m \u001b[32m`servicios-exito-${theme}`\u001b[39m)\u001b[33m;\u001b[39m"
+                      },
+                      "errors": [
+                        {
+                          "location": {
+                            "file": "/home/mosan/Escritorio/friocontrol-pro-wcag22/tests/a11y.spec.js",
+                            "column": 62,
+                            "line": 80
+                          },
+                          "message": "Error: locator.check: Clicking the checkbox did not change its state\nCall log:\n\u001b[2m  - waiting for getByRole('radio', { name: 'Instalación' })\u001b[22m\n\u001b[2m    - locator resolved to <input type=\"radio\" name=\"tipoServicio\" value=\"instalacion\" aria-invalid=\"true\"/>\u001b[22m\n\u001b[2m  - attempting click action\u001b[22m\n\u001b[2m    - waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m    - element is visible, enabled and stable\u001b[22m\n\u001b[2m    - scrolling into view if needed\u001b[22m\n\u001b[2m    - done scrolling\u001b[22m\n\u001b[2m    - performing click action\u001b[22m\n\u001b[2m    - click action done\u001b[22m\n\u001b[2m    - waiting for scheduled navigations to finish\u001b[22m\n\u001b[2m    - navigations have finished\u001b[22m\n\n\n  78 |       await page.getByLabel('Modelo').fill('EFC-300');\n  79 |       await page.getByLabel('Descripción de la falla').fill('No mantiene la temperatura adecuada.');\n> 80 |       await page.getByRole('radio', { name: 'Instalación' }).check();\n     |                                                              ^\n  81 |       await page.getByRole('button', { name: 'Registrar servicio' }).click();\n  82 |       await expect(page.locator('.notice--success')).toBeVisible();\n  83 |       await audit(page, `servicios-exito-${theme}`);\n    at /home/mosan/Escritorio/friocontrol-pro-wcag22/tests/a11y.spec.js:80:62"
+                        }
+                      ],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-08T05:36:42.574Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "/home/mosan/Escritorio/friocontrol-pro-wcag22/test-results/a11y-axe-core-·-tema-oscur-bebe3-s-y-registro-correcto-dark--chromium/test-failed-1.png"
+                        },
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "/home/mosan/Escritorio/friocontrol-pro-wcag22/test-results/a11y-axe-core-·-tema-oscur-bebe3-s-y-registro-correcto-dark--chromium/error-context.md"
+                        },
+                        {
+                          "name": "trace",
+                          "contentType": "application/zip",
+                          "path": "/home/mosan/Escritorio/friocontrol-pro-wcag22/test-results/a11y-axe-core-·-tema-oscur-bebe3-s-y-registro-correcto-dark--chromium/trace.zip"
+                        }
+                      ],
+                      "errorLocation": {
+                        "file": "/home/mosan/Escritorio/friocontrol-pro-wcag22/tests/a11y.spec.js",
+                        "column": 62,
+                        "line": 80
+                      }
+                    }
+                  ],
+                  "status": "unexpected"
+                }
+              ],
+              "id": "2629bfe6b43df460208f-acca2fc5ef484b055959",
+              "file": "a11y.spec.js",
+              "line": 69,
+              "column": 5
+            },
+            {
+              "title": "25 · historial: listado, filtro vacío y diálogo de detalle [dark]",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 7,
+                      "parallelIndex": 7,
+                      "status": "passed",
+                      "duration": 3969,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-08T05:36:42.990Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "2629bfe6b43df460208f-c91d176a7880fa911d0c",
+              "file": "a11y.spec.js",
+              "line": 86,
+              "column": 5
+            },
+            {
+              "title": "25 · vista móvil con menú abierto (375 px) [dark]",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 1,
+                      "parallelIndex": 1,
+                      "status": "passed",
+                      "duration": 2546,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-08T05:36:43.048Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "2629bfe6b43df460208f-cc0267e7c622865fad0b",
+              "file": "a11y.spec.js",
+              "line": 99,
+              "column": 5
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "auth.spec.js",
+      "file": "auth.spec.js",
+      "column": 0,
+      "line": 0,
+      "specs": [],
+      "suites": [
+        {
+          "title": "Inicio de sesión",
+          "file": "auth.spec.js",
+          "line": 5,
+          "column": 6,
+          "specs": [
+            {
+              "title": "01 · inicia sesión con credenciales válidas",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 8,
+                      "parallelIndex": 3,
+                      "status": "passed",
+                      "duration": 1446,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-08T05:36:45.714Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "d5ed79a6b333c2ba7209-1e47c4451da835912e7f",
+              "file": "auth.spec.js",
+              "line": 6,
+              "column": 3
+            },
+            {
+              "title": "02 · muestra errores con campos vacíos y mueve el foco al resumen",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 1,
+                      "parallelIndex": 1,
+                      "status": "passed",
+                      "duration": 510,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-08T05:36:45.612Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "d5ed79a6b333c2ba7209-09370fe6501aea7a9923",
+              "file": "auth.spec.js",
+              "line": 12,
+              "column": 3
+            },
+            {
+              "title": "03 · valida el formato del correo y conserva lo escrito",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 1,
+                      "parallelIndex": 1,
+                      "status": "passed",
+                      "duration": 501,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-08T05:36:46.134Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "d5ed79a6b333c2ba7209-2219e13371aafd7ed432",
+              "file": "auth.spec.js",
+              "line": 28,
+              "column": 3
+            },
+            {
+              "title": "03b · informa de credenciales incorrectas sin bloquear",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 1,
+                      "parallelIndex": 1,
+                      "status": "passed",
+                      "duration": 1121,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-08T05:36:46.647Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "d5ed79a6b333c2ba7209-fac55961fb1d42a741d6",
+              "file": "auth.spec.js",
+              "line": 38,
+              "column": 3
+            },
+            {
+              "title": "04 · muestra y oculta la contraseña con nombre accesible actualizado",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 9,
+                      "parallelIndex": 6,
+                      "status": "passed",
+                      "duration": 492,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-08T05:36:47.303Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "d5ed79a6b333c2ba7209-82d646afaafa8fbe7366",
+              "file": "auth.spec.js",
+              "line": 47,
+              "column": 3
+            },
+            {
+              "title": "04b · admite pegar credenciales y autocompletado (3.3.8)",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 7,
+                      "parallelIndex": 7,
+                      "status": "passed",
+                      "duration": 1141,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-08T05:36:46.976Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "d5ed79a6b333c2ba7209-a1e137aada92cf359a34",
+              "file": "auth.spec.js",
+              "line": 58,
+              "column": 3
+            },
+            {
+              "title": "23 · cierra la sesión y protege las vistas internas",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 8,
+                      "parallelIndex": 3,
+                      "status": "passed",
+                      "duration": 1332,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-08T05:36:47.296Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "d5ed79a6b333c2ba7209-dbf8fa50e7cc09fb9c43",
+              "file": "auth.spec.js",
+              "line": 75,
+              "column": 3
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "clientes.spec.js",
+      "file": "clientes.spec.js",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "06 · registra un cliente nuevo y lo muestra en el listado",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 1,
+                  "status": "passed",
+                  "duration": 1496,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-08T05:36:47.780Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "c603a76171d8d04f9804-c7e12cb7f168558e4ced",
+          "file": "clientes.spec.js",
+          "line": 17,
+          "column": 1
+        },
+        {
+          "title": "06b · valida el formulario de clientes con mensajes específicos",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 5,
+                  "parallelIndex": 5,
+                  "status": "passed",
+                  "duration": 1894,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-08T05:36:47.837Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "c603a76171d8d04f9804-878ab3a25ac593284c6e",
+          "file": "clientes.spec.js",
+          "line": 29,
+          "column": 1
+        },
+        {
+          "title": "07 · edita un cliente existente",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 9,
+                  "parallelIndex": 6,
+                  "status": "passed",
+                  "duration": 1499,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-08T05:36:47.917Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "c603a76171d8d04f9804-cb73e3035a836e0eb750",
+          "file": "clientes.spec.js",
+          "line": 52,
+          "column": 1
+        },
+        {
+          "title": "08 · busca clientes y muestra el estado sin resultados",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 7,
+                  "parallelIndex": 7,
+                  "status": "passed",
+                  "duration": 1430,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-08T05:36:48.133Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "c603a76171d8d04f9804-9521286a720417ffb5e4",
+          "file": "clientes.spec.js",
+          "line": 63,
+          "column": 1
+        },
+        {
+          "title": "09 · elimina un cliente sólo tras confirmar (Cancelar / Escape / Confirmar)",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 8,
+                  "parallelIndex": 3,
+                  "status": "passed",
+                  "duration": 1574,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-08T05:36:48.645Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "c603a76171d8d04f9804-03f497b060d61da7a92e",
+          "file": "clientes.spec.js",
+          "line": 75,
+          "column": 1
+        }
+      ]
+    },
+    {
+      "title": "historial.spec.js",
+      "file": "historial.spec.js",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "13 · filtra por estado y por texto, con estado sin resultados",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 4,
+                  "parallelIndex": 4,
+                  "status": "passed",
+                  "duration": 1946,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-08T05:36:49.145Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "3be1791e713711efc57d-2673f1593bbd5502d542",
+          "file": "historial.spec.js",
+          "line": 11,
+          "column": 1
+        },
+        {
+          "title": "13b · el acceso rápido abre el historial filtrado",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 1,
+                  "status": "passed",
+                  "duration": 2162,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-08T05:36:49.292Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "3be1791e713711efc57d-c395334ed2fe107eeff3",
+          "file": "historial.spec.js",
+          "line": 28,
+          "column": 1
+        },
+        {
+          "title": "14 · consulta el detalle y cambia el estado de un servicio",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 9,
+                  "parallelIndex": 6,
+                  "status": "passed",
+                  "duration": 2441,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-08T05:36:49.436Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "3be1791e713711efc57d-ec9575cda233d6448f03",
+          "file": "historial.spec.js",
+          "line": 36,
+          "column": 1
+        },
+        {
+          "title": "14b · elimina un servicio tras confirmar",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 7,
+                  "parallelIndex": 7,
+                  "status": "passed",
+                  "duration": 1794,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-08T05:36:49.580Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "3be1791e713711efc57d-a1cc32526d668263ab2d",
+          "file": "historial.spec.js",
+          "line": 55,
+          "column": 1
+        },
+        {
+          "title": "22 · los diálogos funcionan con teclado: foco inicial, Tab contenido, Escape y retorno del foco",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 5,
+                  "parallelIndex": 5,
+                  "status": "passed",
+                  "duration": 2102,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-08T05:36:49.745Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "3be1791e713711efc57d-c35a6e18742609145faf",
+          "file": "historial.spec.js",
+          "line": 63,
+          "column": 1
+        }
+      ]
+    },
+    {
+      "title": "navegacion.spec.js",
+      "file": "navegacion.spec.js",
+      "column": 0,
+      "line": 0,
+      "specs": [],
+      "suites": [
+        {
+          "title": "Navegación",
+          "file": "navegacion.spec.js",
+          "line": 12,
+          "column": 6,
+          "specs": [
+            {
+              "title": "05 · navega entre todas las vistas desde el menú principal",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 10,
+                      "parallelIndex": 2,
+                      "status": "passed",
+                      "duration": 2051,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-08T05:36:50.462Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "743aecf423701b1816c5-c44344439b49e09403c1",
+              "file": "navegacion.spec.js",
+              "line": 13,
+              "column": 3
+            },
+            {
+              "title": "19 · recorre la interfaz con Tab / Shift+Tab en orden lógico",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 8,
+                      "parallelIndex": 3,
+                      "status": "passed",
+                      "duration": 1877,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-08T05:36:50.234Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "743aecf423701b1816c5-7c0f0899e1ed00d0ff87",
+              "file": "navegacion.spec.js",
+              "line": 25,
+              "column": 3
+            },
+            {
+              "title": "20 · el enlace «Saltar al contenido principal» lleva el foco a <main>",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 4,
+                      "parallelIndex": 4,
+                      "status": "passed",
+                      "duration": 1450,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-08T05:36:51.116Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "743aecf423701b1816c5-f718345b1f4b2b9b7629",
+              "file": "navegacion.spec.js",
+              "line": 57,
+              "column": 3
+            },
+            {
+              "title": "21 · el foco es visible (contorno ≥ 2 px) y no queda oculto",
+              "ok": false,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 7,
+                      "parallelIndex": 7,
+                      "status": "failed",
+                      "duration": 1711,
+                      "error": {
+                        "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBeGreaterThan\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m\n\nExpected: > \u001b[32m64\u001b[39m\nReceived:   \u001b[31m53.5\u001b[39m",
+                        "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBeGreaterThan\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m\n\nExpected: > \u001b[32m64\u001b[39m\nReceived:   \u001b[31m53.5\u001b[39m\n    at /home/mosan/Escritorio/friocontrol-pro-wcag22/tests/navegacion.spec.js:88:27",
+                        "location": {
+                          "file": "/home/mosan/Escritorio/friocontrol-pro-wcag22/tests/navegacion.spec.js",
+                          "column": 27,
+                          "line": 88
+                        },
+                        "snippet": " \u001b[90m 86 |\u001b[39m       expect(info\u001b[33m.\u001b[39mstyle)\u001b[33m.\u001b[39mtoBe(\u001b[32m'solid'\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 87 |\u001b[39m       expect(info\u001b[33m.\u001b[39mwidth)\u001b[33m.\u001b[39mtoBeGreaterThanOrEqual(\u001b[35m2\u001b[39m)\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 88 |\u001b[39m       expect(info\u001b[33m.\u001b[39mbottom)\u001b[33m.\u001b[39mtoBeGreaterThan(info\u001b[33m.\u001b[39mheaderBottom)\u001b[33m;\u001b[39m \u001b[90m// no tapado por la cabecera fija (2.4.11)\u001b[39m\n \u001b[90m    |\u001b[39m                           \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 89 |\u001b[39m       expect(info\u001b[33m.\u001b[39mtop)\u001b[33m.\u001b[39mtoBeLessThan(info\u001b[33m.\u001b[39mvh)\u001b[33m;\u001b[39m\n \u001b[90m 90 |\u001b[39m     }\n \u001b[90m 91 |\u001b[39m   })\u001b[33m;\u001b[39m"
+                      },
+                      "errors": [
+                        {
+                          "location": {
+                            "file": "/home/mosan/Escritorio/friocontrol-pro-wcag22/tests/navegacion.spec.js",
+                            "column": 27,
+                            "line": 88
+                          },
+                          "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBeGreaterThan\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m\n\nExpected: > \u001b[32m64\u001b[39m\nReceived:   \u001b[31m53.5\u001b[39m\n\n  86 |       expect(info.style).toBe('solid');\n  87 |       expect(info.width).toBeGreaterThanOrEqual(2);\n> 88 |       expect(info.bottom).toBeGreaterThan(info.headerBottom); // no tapado por la cabecera fija (2.4.11)\n     |                           ^\n  89 |       expect(info.top).toBeLessThan(info.vh);\n  90 |     }\n  91 |   });\n    at /home/mosan/Escritorio/friocontrol-pro-wcag22/tests/navegacion.spec.js:88:27"
+                        }
+                      ],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-08T05:36:51.401Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "/home/mosan/Escritorio/friocontrol-pro-wcag22/test-results/navegacion-Navegación-21-·-9ff0b-no-≥-2-px-y-no-queda-oculto-chromium/test-failed-1.png"
+                        },
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "/home/mosan/Escritorio/friocontrol-pro-wcag22/test-results/navegacion-Navegación-21-·-9ff0b-no-≥-2-px-y-no-queda-oculto-chromium/error-context.md"
+                        },
+                        {
+                          "name": "trace",
+                          "contentType": "application/zip",
+                          "path": "/home/mosan/Escritorio/friocontrol-pro-wcag22/test-results/navegacion-Navegación-21-·-9ff0b-no-≥-2-px-y-no-queda-oculto-chromium/trace.zip"
+                        }
+                      ],
+                      "errorLocation": {
+                        "file": "/home/mosan/Escritorio/friocontrol-pro-wcag22/tests/navegacion.spec.js",
+                        "column": 27,
+                        "line": 88
+                      }
+                    }
+                  ],
+                  "status": "unexpected"
+                }
+              ],
+              "id": "743aecf423701b1816c5-0bd834b8eebc20750d0c",
+              "file": "navegacion.spec.js",
+              "line": 71,
+              "column": 3
+            },
+            {
+              "title": "21b · el menú móvil funciona con teclado y Escape lo cierra",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 1,
+                      "parallelIndex": 1,
+                      "status": "passed",
+                      "duration": 1405,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-08T05:36:51.475Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "743aecf423701b1816c5-4adae84567a5d88a1462",
+              "file": "navegacion.spec.js",
+              "line": 93,
+              "column": 3
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "responsive.spec.js",
+      "file": "responsive.spec.js",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "24 · sin desplazamiento horizontal y objetivos táctiles adecuados a 320 px",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 5,
+                  "parallelIndex": 5,
+                  "status": "passed",
+                  "duration": 2025,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-08T05:36:51.866Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "68833bfb7a01a66a4f98-bbcf41f7985a15866595",
+          "file": "responsive.spec.js",
+          "line": 9,
+          "column": 3
+        },
+        {
+          "title": "24 · sin desplazamiento horizontal y objetivos táctiles adecuados a 375 px",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 9,
+                  "parallelIndex": 6,
+                  "status": "passed",
+                  "duration": 2058,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-08T05:36:51.897Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "68833bfb7a01a66a4f98-faf93f2687bc761d536e",
+          "file": "responsive.spec.js",
+          "line": 9,
+          "column": 3
+        },
+        {
+          "title": "24 · sin desplazamiento horizontal y objetivos táctiles adecuados a 390 px",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 11,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 2127,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-08T05:36:52.628Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "68833bfb7a01a66a4f98-792200170e330a39bcce",
+          "file": "responsive.spec.js",
+          "line": 9,
+          "column": 3
+        },
+        {
+          "title": "24 · sin desplazamiento horizontal y objetivos táctiles adecuados a 768 px",
+          "ok": false,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 8,
+                  "parallelIndex": 3,
+                  "status": "failed",
+                  "duration": 2148,
+                  "error": {
+                    "message": "Error: historial.html a 768px\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32mtrue\u001b[39m\nReceived: \u001b[31mfalse\u001b[39m",
+                    "stack": "Error: historial.html a 768px\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32mtrue\u001b[39m\nReceived: \u001b[31mfalse\u001b[39m\n    at /home/mosan/Escritorio/friocontrol-pro-wcag22/tests/responsive.spec.js:21:69",
+                    "location": {
+                      "file": "/home/mosan/Escritorio/friocontrol-pro-wcag22/tests/responsive.spec.js",
+                      "column": 69,
+                      "line": 21
+                    },
+                    "snippet": " \u001b[90m 19 |\u001b[39m         \u001b[36mawait\u001b[39m settle(page)\u001b[33m;\u001b[39m\n \u001b[90m 20 |\u001b[39m       }\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 21 |\u001b[39m       expect(\u001b[36mawait\u001b[39m noHorizontalOverflow(page)\u001b[33m,\u001b[39m \u001b[32m`${p} a ${width}px`\u001b[39m)\u001b[33m.\u001b[39mtoBe(\u001b[36mtrue\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                                                                     \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 22 |\u001b[39m       \u001b[90m// Botones y campos visibles ≥ 24×24 px (2.5.8); el diseño apunta a 44×44 px\u001b[39m\n \u001b[90m 23 |\u001b[39m       \u001b[36mconst\u001b[39m small \u001b[33m=\u001b[39m \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mevaluate(() \u001b[33m=>\u001b[39m \u001b[33mArray\u001b[39m\u001b[33m.\u001b[39mfrom(document\u001b[33m.\u001b[39mquerySelectorAll(\u001b[32m'button, input:not([type=hidden]):not([type=radio]), select, textarea, .btn'\u001b[39m))\n \u001b[90m 24 |\u001b[39m         \u001b[33m.\u001b[39mfilter((el) \u001b[33m=>\u001b[39m el\u001b[33m.\u001b[39moffsetParent \u001b[33m!==\u001b[39m \u001b[36mnull\u001b[39m)"
+                  },
+                  "errors": [
+                    {
+                      "location": {
+                        "file": "/home/mosan/Escritorio/friocontrol-pro-wcag22/tests/responsive.spec.js",
+                        "column": 69,
+                        "line": 21
+                      },
+                      "message": "Error: historial.html a 768px\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32mtrue\u001b[39m\nReceived: \u001b[31mfalse\u001b[39m\n\n  19 |         await settle(page);\n  20 |       }\n> 21 |       expect(await noHorizontalOverflow(page), `${p} a ${width}px`).toBe(true);\n     |                                                                     ^\n  22 |       // Botones y campos visibles ≥ 24×24 px (2.5.8); el diseño apunta a 44×44 px\n  23 |       const small = await page.evaluate(() => Array.from(document.querySelectorAll('button, input:not([type=hidden]):not([type=radio]), select, textarea, .btn'))\n  24 |         .filter((el) => el.offsetParent !== null)\n    at /home/mosan/Escritorio/friocontrol-pro-wcag22/tests/responsive.spec.js:21:69"
+                    }
+                  ],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-08T05:36:52.129Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "screenshot",
+                      "contentType": "image/png",
+                      "path": "/home/mosan/Escritorio/friocontrol-pro-wcag22/test-results/responsive-24-·-sin-despla-7d3a8-táctiles-adecuados-a-768-px-chromium/test-failed-1.png"
+                    },
+                    {
+                      "name": "error-context",
+                      "contentType": "text/markdown",
+                      "path": "/home/mosan/Escritorio/friocontrol-pro-wcag22/test-results/responsive-24-·-sin-despla-7d3a8-táctiles-adecuados-a-768-px-chromium/error-context.md"
+                    },
+                    {
+                      "name": "trace",
+                      "contentType": "application/zip",
+                      "path": "/home/mosan/Escritorio/friocontrol-pro-wcag22/test-results/responsive-24-·-sin-despla-7d3a8-táctiles-adecuados-a-768-px-chromium/trace.zip"
+                    }
+                  ],
+                  "errorLocation": {
+                    "file": "/home/mosan/Escritorio/friocontrol-pro-wcag22/tests/responsive.spec.js",
+                    "column": 69,
+                    "line": 21
+                  }
+                }
+              ],
+              "status": "unexpected"
+            }
+          ],
+          "id": "68833bfb7a01a66a4f98-124bc8cf0afdf55572d6",
+          "file": "responsive.spec.js",
+          "line": 9,
+          "column": 3
+        },
+        {
+          "title": "24 · sin desplazamiento horizontal y objetivos táctiles adecuados a 1024 px",
+          "ok": false,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 4,
+                  "parallelIndex": 4,
+                  "status": "failed",
+                  "duration": 2271,
+                  "error": {
+                    "message": "Error: historial.html a 1024px\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32mtrue\u001b[39m\nReceived: \u001b[31mfalse\u001b[39m",
+                    "stack": "Error: historial.html a 1024px\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32mtrue\u001b[39m\nReceived: \u001b[31mfalse\u001b[39m\n    at /home/mosan/Escritorio/friocontrol-pro-wcag22/tests/responsive.spec.js:21:69",
+                    "location": {
+                      "file": "/home/mosan/Escritorio/friocontrol-pro-wcag22/tests/responsive.spec.js",
+                      "column": 69,
+                      "line": 21
+                    },
+                    "snippet": " \u001b[90m 19 |\u001b[39m         \u001b[36mawait\u001b[39m settle(page)\u001b[33m;\u001b[39m\n \u001b[90m 20 |\u001b[39m       }\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 21 |\u001b[39m       expect(\u001b[36mawait\u001b[39m noHorizontalOverflow(page)\u001b[33m,\u001b[39m \u001b[32m`${p} a ${width}px`\u001b[39m)\u001b[33m.\u001b[39mtoBe(\u001b[36mtrue\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                                                                     \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 22 |\u001b[39m       \u001b[90m// Botones y campos visibles ≥ 24×24 px (2.5.8); el diseño apunta a 44×44 px\u001b[39m\n \u001b[90m 23 |\u001b[39m       \u001b[36mconst\u001b[39m small \u001b[33m=\u001b[39m \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mevaluate(() \u001b[33m=>\u001b[39m \u001b[33mArray\u001b[39m\u001b[33m.\u001b[39mfrom(document\u001b[33m.\u001b[39mquerySelectorAll(\u001b[32m'button, input:not([type=hidden]):not([type=radio]), select, textarea, .btn'\u001b[39m))\n \u001b[90m 24 |\u001b[39m         \u001b[33m.\u001b[39mfilter((el) \u001b[33m=>\u001b[39m el\u001b[33m.\u001b[39moffsetParent \u001b[33m!==\u001b[39m \u001b[36mnull\u001b[39m)"
+                  },
+                  "errors": [
+                    {
+                      "location": {
+                        "file": "/home/mosan/Escritorio/friocontrol-pro-wcag22/tests/responsive.spec.js",
+                        "column": 69,
+                        "line": 21
+                      },
+                      "message": "Error: historial.html a 1024px\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32mtrue\u001b[39m\nReceived: \u001b[31mfalse\u001b[39m\n\n  19 |         await settle(page);\n  20 |       }\n> 21 |       expect(await noHorizontalOverflow(page), `${p} a ${width}px`).toBe(true);\n     |                                                                     ^\n  22 |       // Botones y campos visibles ≥ 24×24 px (2.5.8); el diseño apunta a 44×44 px\n  23 |       const small = await page.evaluate(() => Array.from(document.querySelectorAll('button, input:not([type=hidden]):not([type=radio]), select, textarea, .btn'))\n  24 |         .filter((el) => el.offsetParent !== null)\n    at /home/mosan/Escritorio/friocontrol-pro-wcag22/tests/responsive.spec.js:21:69"
+                    }
+                  ],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-08T05:36:52.593Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "screenshot",
+                      "contentType": "image/png",
+                      "path": "/home/mosan/Escritorio/friocontrol-pro-wcag22/test-results/responsive-24-·-sin-despla-62ca1-áctiles-adecuados-a-1024-px-chromium/test-failed-1.png"
+                    },
+                    {
+                      "name": "error-context",
+                      "contentType": "text/markdown",
+                      "path": "/home/mosan/Escritorio/friocontrol-pro-wcag22/test-results/responsive-24-·-sin-despla-62ca1-áctiles-adecuados-a-1024-px-chromium/error-context.md"
+                    },
+                    {
+                      "name": "trace",
+                      "contentType": "application/zip",
+                      "path": "/home/mosan/Escritorio/friocontrol-pro-wcag22/test-results/responsive-24-·-sin-despla-62ca1-áctiles-adecuados-a-1024-px-chromium/trace.zip"
+                    }
+                  ],
+                  "errorLocation": {
+                    "file": "/home/mosan/Escritorio/friocontrol-pro-wcag22/tests/responsive.spec.js",
+                    "column": 69,
+                    "line": 21
+                  }
+                }
+              ],
+              "status": "unexpected"
+            }
+          ],
+          "id": "68833bfb7a01a66a4f98-53972206d57bc6ce85b6",
+          "file": "responsive.spec.js",
+          "line": 9,
+          "column": 3
+        },
+        {
+          "title": "24 · sin desplazamiento horizontal y objetivos táctiles adecuados a 1440 px",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 10,
+                  "parallelIndex": 2,
+                  "status": "passed",
+                  "duration": 2143,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-08T05:36:52.633Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "68833bfb7a01a66a4f98-245055dd60d9244a0fcb",
+          "file": "responsive.spec.js",
+          "line": 9,
+          "column": 3
+        },
+        {
+          "title": "24b · en móvil el historial se presenta como tarjetas y en escritorio como tabla",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 1,
+                  "status": "passed",
+                  "duration": 1473,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-08T05:36:52.904Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "68833bfb7a01a66a4f98-c924aed0667c4cd8c665",
+          "file": "responsive.spec.js",
+          "line": 32,
+          "column": 1
+        },
+        {
+          "title": "27 · texto al 200 % y reajuste equivalente a 320 px sin pérdida de contenido",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 12,
+                  "parallelIndex": 7,
+                  "status": "passed",
+                  "duration": 2667,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-08T05:36:53.649Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "68833bfb7a01a66a4f98-b92e3220dac65e69c70c",
+          "file": "responsive.spec.js",
+          "line": 44,
+          "column": 1
+        }
+      ],
+      "suites": [
+        {
+          "title": "movimiento reducido",
+          "file": "responsive.spec.js",
+          "line": 73,
+          "column": 6,
+          "specs": [
+            {
+              "title": "28 · con prefers-reduced-motion se desactivan transiciones y animaciones",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 5,
+                      "parallelIndex": 5,
+                      "status": "passed",
+                      "duration": 1332,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-08T05:36:53.903Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "68833bfb7a01a66a4f98-46126892d903cd236231",
+              "file": "responsive.spec.js",
+              "line": 75,
+              "column": 3
+            }
+          ]
+        },
+        {
+          "title": "movimiento normal",
+          "file": "responsive.spec.js",
+          "line": 90,
+          "column": 6,
+          "specs": [
+            {
+              "title": "28b · sin la preferencia, las transiciones son breves (≤ 150 ms)",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 9,
+                      "parallelIndex": 6,
+                      "status": "passed",
+                      "duration": 331,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-08T05:36:53.974Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "68833bfb7a01a66a4f98-10218110fe41fe104096",
+              "file": "responsive.spec.js",
+              "line": 92,
+              "column": 3
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "servicios.spec.js",
+      "file": "servicios.spec.js",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "10 · registra una orden de servicio completa",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 9,
+                  "parallelIndex": 6,
+                  "status": "passed",
+                  "duration": 1797,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-08T05:36:54.324Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "03378f9ba5b5e189e4d8-0e3a0eae9c5b6d75dab5",
+          "file": "servicios.spec.js",
+          "line": 25,
+          "column": 1
+        },
+        {
+          "title": "11 · impide registrar servicios incompletos y señala cada campo",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 1,
+                  "status": "passed",
+                  "duration": 1817,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-08T05:36:54.391Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "03378f9ba5b5e189e4d8-e7a2e211ccec7a282e6d",
+          "file": "servicios.spec.js",
+          "line": 36,
+          "column": 1
+        },
+        {
+          "title": "12 · los datos persisten después de recargar",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 13,
+                  "parallelIndex": 3,
+                  "status": "passed",
+                  "duration": 2430,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-08T05:36:54.881Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "03378f9ba5b5e189e4d8-c6c4594055955d0d2109",
+          "file": "servicios.spec.js",
+          "line": 62,
+          "column": 1
+        },
+        {
+          "title": "12b · reutiliza el equipo anterior del cliente (entrada redundante 3.3.7)",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 10,
+                  "parallelIndex": 2,
+                  "status": "passed",
+                  "duration": 1437,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-08T05:36:54.788Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "03378f9ba5b5e189e4d8-5069d5d829960bdbe296",
+          "file": "servicios.spec.js",
+          "line": 76,
+          "column": 1
+        },
+        {
+          "title": "15 · el panel de control se actualiza con los nuevos registros",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 11,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 2577,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-08T05:36:54.866Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "03378f9ba5b5e189e4d8-5d02dc6a412ce3c95932",
+          "file": "servicios.spec.js",
+          "line": 86,
+          "column": 1
+        }
+      ]
+    },
+    {
+      "title": "tema.spec.js",
+      "file": "tema.spec.js",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "16 · activa el modo oscuro",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 14,
+                  "parallelIndex": 4,
+                  "status": "passed",
+                  "duration": 1450,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-08T05:36:55.663Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "b451420f4ccb16b14fb9-fc7c22e579f938680016",
+          "file": "tema.spec.js",
+          "line": 9,
+          "column": 1
+        },
+        {
+          "title": "17 · vuelve al modo claro",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 5,
+                  "parallelIndex": 5,
+                  "status": "passed",
+                  "duration": 1355,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-08T05:36:55.248Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "b451420f4ccb16b14fb9-7b214baa518bb040f81c",
+          "file": "tema.spec.js",
+          "line": 20,
+          "column": 1
+        },
+        {
+          "title": "18 · el tema elegido persiste entre vistas, recargas y en el inicio de sesión",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 9,
+                  "parallelIndex": 6,
+                  "status": "passed",
+                  "duration": 1464,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-08T05:36:56.140Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "b451420f4ccb16b14fb9-48430a89d641abc13141",
+          "file": "tema.spec.js",
+          "line": 30,
+          "column": 1
+        }
+      ],
+      "suites": [
+        {
+          "title": "preferencia del sistema",
+          "file": "tema.spec.js",
+          "line": 42,
+          "column": 6,
+          "specs": [
+            {
+              "title": "18b · sin preferencia guardada respeta prefers-color-scheme",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 1,
+                      "parallelIndex": 1,
+                      "status": "passed",
+                      "duration": 331,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-08T05:36:56.228Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "b451420f4ccb16b14fb9-8cb39201876f54c6e1cf",
+              "file": "tema.spec.js",
+              "line": 44,
+              "column": 3
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "stats": {
+    "startTime": "2026-12-08T05:36:39.808Z",
+    "duration": 17843.858,
+    "expected": 49,
+    "skipped": 0,
+    "unexpected": 7,
+    "flaky": 0
+  }
+}

@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="es" data-protected>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Panel de control — FríoControl Pro</title>
+  <meta name="description" content="Panel de control de FríoControl Pro: indicadores de clientes, servicios pendientes, completados y equipos registrados.">
+  <meta name="color-scheme" content="light dark">
+  <link rel="icon" href="assets/images/logo.svg" type="image/svg+xml">
+  <script src="assets/js/boot.js"></script>
+  <link rel="stylesheet" href="assets/css/tokens.css">
+  <link rel="stylesheet" href="assets/css/base.css">
+  <link rel="stylesheet" href="assets/css/layout.css">
+  <link rel="stylesheet" href="assets/css/components.css">
+  <script type="module" src="assets/js/page-dashboard.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#contenido">Saltar al contenido principal</a>
+
+  <header class="topbar">
+    <a class="brand" href="dashboard.html">
+      <img src="assets/images/logo.svg" alt="" width="36" height="36">
+      <span class="brand__name">FríoControl <span class="brand__accent">Pro</span></span><span class="sr-only">, ir al panel de control</span>
+    </a>
+    <button type="button" class="btn btn--secondary menu-toggle" aria-expanded="false" aria-controls="nav-principal">
+      <svg class="icon" aria-hidden="true" focusable="false"><use href="assets/icons/sprite.svg#i-menu"></use></svg><span data-label>Menú</span>
+    </button>
+    <div class="topbar__actions">
+      <p class="user-chip"><span class="avatar" aria-hidden="true">TD</span><span>Sesión: <strong data-user-name>Usuario</strong></span></p>
+      <button type="button" class="btn btn--secondary btn--sm theme-toggle" data-theme-toggle aria-pressed="false">
+        <svg class="icon icon-moon" aria-hidden="true" focusable="false"><use href="assets/icons/sprite.svg#i-moon"></use></svg><svg class="icon icon-sun" aria-hidden="true" focusable="false"><use href="assets/icons/sprite.svg#i-sun"></use></svg><span>Modo oscuro</span>
+      </button>
+      <button type="button" class="btn btn--ghost btn--sm" data-logout>
+        <svg class="icon" aria-hidden="true" focusable="false"><use href="assets/icons/sprite.svg#i-logout"></use></svg><span>Cerrar sesión</span>
+      </button>
+    </div>
+  </header>
+
+  <div class="app-body">
+    <nav id="nav-principal" class="sidebar" aria-labelledby="nav-titulo">
+      <p class="sidebar__title" id="nav-titulo">Menú principal</p>
+      <ul class="nav-list">
+        <li><a class="nav-link" href="dashboard.html" aria-current="page"><svg class="icon" aria-hidden="true" focusable="false"><use href="assets/icons/sprite.svg#i-grid"></use></svg><span>Panel de control</span></a></li>
+        <li><a class="nav-link" href="clientes.html"><svg class="icon" aria-hidden="true" focusable="false"><use href="assets/icons/sprite.svg#i-users"></use></svg><span>Gestión de clientes</span></a></li>
+        <li><a class="nav-link" href="servicios.html"><svg class="icon" aria-hidden="true" focusable="false"><use href="assets/icons/sprite.svg#i-wrench"></use></svg><span>Registrar servicio</span></a></li>
+        <li><a class="nav-link" href="historial.html"><svg class="icon" aria-hidden="true" focusable="false"><use href="assets/icons/sprite.svg#i-history"></use></svg><span>Historial de servicios</span></a></li>
+      </ul>
+      <p class="sidebar__note">Prototipo académico. Los datos son ficticios y se guardan sólo en este navegador.</p>
+    </nav>
+
+    <div class="app-main">
+      <main id="contenido" class="content" tabindex="-1">
+        <div class="page-header">
+          <div>
+            <h1>Panel de control</h1>
+            <p>Resumen de la actividad del taller. Las cifras se calculan con los datos registrados en este prototipo.</p>
+          </div>
+          <a class="btn btn--primary" href="servicios.html"><svg class="icon" aria-hidden="true" focusable="false"><use href="assets/icons/sprite.svg#i-plus"></use></svg><span>Registrar servicio</span></a>
+        </div>
+
+        <div id="avisos" role="status"></div>
+
+        <section aria-labelledby="indicadores-titulo" class="stack">
+          <h2 id="indicadores-titulo">Indicadores</h2>
+          <ul class="grid grid--stats" style="list-style:none;margin-top:0;padding:0">
+          <li class="card stat">
+            <span class="stat__icon stat__icon--info"><svg class="icon icon--lg" aria-hidden="true" focusable="false"><use href="assets/icons/sprite.svg#i-users"></use></svg></span>
+            <div>
+              <h3 id="stat-clientes-titulo">Clientes registrados</h3>
+              <p class="stat__value" data-stat="clientes">0</p>
+              <p class="stat__hint" data-stat-hint="clientes" id="stat-clientes-ayuda">&nbsp;</p>
+            </div>
+          </li>
+          <li class="card stat">
+            <span class="stat__icon stat__icon--warning"><svg class="icon icon--lg" aria-hidden="true" focusable="false"><use href="assets/icons/sprite.svg#i-clock"></use></svg></span>
+            <div>
+              <h3 id="stat-pendientes-titulo">Servicios pendientes</h3>
+              <p class="stat__value" data-stat="pendientes">0</p>
+              <p class="stat__hint" data-stat-hint="pendientes" id="stat-pendientes-ayuda">&nbsp;</p>
+            </div>
+          </li>
+          <li class="card stat">
+            <span class="stat__icon stat__icon--success"><svg class="icon icon--lg" aria-hidden="true" focusable="false"><use href="assets/icons/sprite.svg#i-check"></use></svg></span>
+            <div>
+              <h3 id="stat-completados-titulo">Servicios completados</h3>
+              <p class="stat__value" data-stat="completados">0</p>
+              <p class="stat__hint" data-stat-hint="completados" id="stat-completados-ayuda">&nbsp;</p>
+            </div>
+          </li>
+          <li class="card stat">
+            <span class="stat__icon stat__icon--progress"><svg class="icon icon--lg" aria-hidden="true" focusable="false"><use href="assets/icons/sprite.svg#i-box"></use></svg></span>
+            <div>
+              <h3 id="stat-equipos-titulo">Equipos registrados</h3>
+              <p class="stat__value" data-stat="equipos">0</p>
+              <p class="stat__hint" data-stat-hint="equipos" id="stat-equipos-ayuda">&nbsp;</p>
+            </div>
+          </li>
+          </ul>
+        </section>
+
+        <div class="grid grid--2" style="margin-top:var(--space-5)">
+          <section class="card" aria-labelledby="recientes-titulo">
+            <div class="card__header">
+              <h2 id="recientes-titulo">Servicios recientes</h2>
+              <a href="historial.html">Ver historial completo</a>
+            </div>
+            <div id="recientes"></div>
+          </section>
+
+          <div class="stack">
+            <section class="card" aria-labelledby="accesos-titulo">
+              <h2 id="accesos-titulo">Accesos rápidos</h2>
+              <ul class="quick-links">
+                <li><a class="quick-link" href="clientes.html"><svg class="icon" aria-hidden="true" focusable="false"><use href="assets/icons/sprite.svg#i-user-plus"></use></svg><span>Registrar cliente<small>Añadir un nuevo cliente al directorio</small></span></a></li>
+                <li><a class="quick-link" href="servicios.html"><svg class="icon" aria-hidden="true" focusable="false"><use href="assets/icons/sprite.svg#i-wrench"></use></svg><span>Registrar servicio técnico<small>Crear una nueva orden de servicio</small></span></a></li>
+                <li><a class="quick-link" href="historial.html?estado=pendiente"><svg class="icon" aria-hidden="true" focusable="false"><use href="assets/icons/sprite.svg#i-clock"></use></svg><span>Ver servicios pendientes<small>Historial filtrado por estado «Pendiente»</small></span></a></li>
+              </ul>
+            </section>
+
+            <section class="card" aria-labelledby="distribucion-titulo">
+              <h2 id="distribucion-titulo">Servicios por estado</h2>
+              <ul class="recent-list" id="distribucion"></ul>
+            </section>
+          </div>
+        </div>
+      </main>
+      <footer class="app-footer">
+        <p>FríoControl Pro · Prototipo académico — Interacción Humano-Computador, Actividad 7 · Datos ficticios</p>
+      </footer>
+    </div>
+  </div>
+</body>
+</html>

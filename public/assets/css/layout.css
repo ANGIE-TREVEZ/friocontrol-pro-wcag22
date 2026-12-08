@@ -1,0 +1,193 @@
+/* =========================================================
+   Estructura de la aplicación: cabecera, menú lateral, contenido
+   Mobile-first. Reajuste a 320 px CSS sin desplazamiento
+   horizontal (1.4.10).
+   ========================================================= */
+
+/* ---------- Cabecera ---------- */
+.topbar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space-2) var(--space-3);
+  padding: var(--space-2) var(--space-4);
+  min-height: var(--header-h);
+  background: var(--color-surface);
+  border-bottom: 1px solid var(--color-border);
+  box-shadow: var(--shadow-sm);
+  position: relative;
+  z-index: 50;
+}
+
+.brand {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-2);
+  min-height: var(--target-min);
+  color: var(--color-text);
+  text-decoration: none;
+  font-weight: 800;
+  font-size: 1.125rem;
+  letter-spacing: -0.01em;
+  margin-right: auto;
+}
+.brand img { width: 2.25rem; height: 2.25rem; }
+.brand__accent { color: var(--color-primary); }
+.brand:hover .brand__name { text-decoration: underline; }
+
+.topbar__actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space-2);
+}
+
+.user-chip {
+  display: none;
+  align-items: center;
+  gap: var(--space-2);
+  color: var(--color-text-muted);
+  font-size: 0.875rem;
+}
+.user-chip strong { color: var(--color-text); font-weight: 600; }
+.avatar {
+  display: inline-grid;
+  place-items: center;
+  width: 2.25rem; height: 2.25rem;
+  border-radius: 50%;
+  background: var(--color-info-bg);
+  color: var(--color-info);
+  font-weight: 700;
+  font-size: 0.875rem;
+}
+
+/* ---------- Cuerpo ---------- */
+.app-body { display: block; }
+
+.sidebar {
+  background: var(--color-sidebar);
+  color: var(--color-sidebar-text);
+  padding: var(--space-3);
+}
+.sidebar__title {
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--color-sidebar-muted);
+  margin: var(--space-2) var(--space-3) var(--space-2);
+  font-weight: 700;
+}
+.nav-list { list-style: none; margin: 0; padding: 0; display: grid; gap: var(--space-1); }
+.nav-link {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+  min-height: var(--target-min);
+  padding: var(--space-2) var(--space-3);
+  border-radius: var(--radius-md);
+  color: var(--color-sidebar-text);
+  text-decoration: none;
+  font-weight: 500;
+  border-left: 4px solid transparent;
+  transition: background-color var(--transition);
+}
+.nav-link:hover { background: rgb(255 255 255 / 0.08); text-decoration: underline; }
+.nav-link[aria-current="page"] {
+  background: rgb(255 255 255 / 0.12);
+  border-left-color: #8cc4ff;
+  font-weight: 700;
+}
+.sidebar :focus-visible {
+  outline-color: #ffd166;
+  box-shadow: 0 0 0 2px var(--color-sidebar);
+}
+.sidebar__note {
+  margin: var(--space-5) var(--space-3) var(--space-2);
+  padding: var(--space-3);
+  border: 1px solid rgb(255 255 255 / 0.2);
+  border-radius: var(--radius-md);
+  font-size: 0.8125rem;
+  color: var(--color-sidebar-muted);
+}
+
+/* Menú móvil: botón de divulgación (aria-expanded) */
+/* El botón de menú va justo después de la marca, en el DOM y en pantalla */
+.topbar__actions { flex: 1 1 100%; justify-content: flex-end; }
+@media (min-width: 40em) { .topbar__actions { flex: 0 1 auto; } }
+@media (max-width: 59.99em) {
+  .sidebar:not(.is-open) { display: none; }
+  .sidebar { border-bottom: 1px solid var(--color-border); }
+}
+
+.app-main { min-width: 0; display: flex; flex-direction: column; min-height: calc(100vh - var(--header-h)); }
+
+.content {
+  flex: 1;
+  width: 100%;
+  max-width: 82rem;
+  margin: 0 auto;
+  padding: var(--space-5) var(--space-4) var(--space-6);
+}
+
+.page-header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: var(--space-3);
+  margin-bottom: var(--space-5);
+}
+.page-header p { color: var(--color-text-muted); margin: 0; max-width: 60ch; }
+.page-header h1 { margin-bottom: var(--space-1); }
+
+.app-footer {
+  padding: var(--space-4);
+  border-top: 1px solid var(--color-border);
+  color: var(--color-text-muted);
+  font-size: 0.875rem;
+  text-align: center;
+}
+.app-footer p { margin: 0; }
+
+/* ---------- Escritorio ---------- */
+@media (min-width: 40em) {
+  .user-chip { display: inline-flex; }
+  .content { padding: var(--space-6) var(--space-5) var(--space-7); }
+}
+
+@media (min-width: 60em) {
+  .topbar .menu-toggle { display: none; }
+  .app-body {
+    display: grid;
+
+    grid-template-columns: var(--sidebar-w) minmax(0, 1fr);
+  }
+  /* Columna del menú lateral pintada a toda la altura (sin degradados,
+     para que las herramientas de contraste determinen el fondo real). */
+  .app-body::before {
+    content: "";
+    position: fixed;
+    inset: 0 auto 0 0;
+    width: var(--sidebar-w);
+    background: var(--color-sidebar);
+    z-index: -1;
+  }
+  .sidebar {
+    position: sticky;
+    top: var(--header-h);
+    height: calc(100vh - var(--header-h));
+    overflow-y: auto;
+    padding: var(--space-4) var(--space-3);
+  }
+}
+
+/* Cabecera fija sólo cuando hay espacio vertical suficiente:
+   con zoom alto o pantallas bajas deja de ser fija para no tapar
+   contenido ni el foco (2.4.11, 1.4.10). */
+@media (min-width: 60em) and (min-height: 34em) {
+  html { scroll-padding-top: calc(var(--header-h) + 1.5rem); }
+  .topbar { position: sticky; top: 0; height: var(--header-h); flex-wrap: nowrap; }
+}
+@media (min-width: 60em) and (max-height: 33.99em) {
+  .sidebar { position: static; height: auto; }
+}

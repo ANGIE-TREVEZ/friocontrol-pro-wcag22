@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="es" data-protected>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Gestión de clientes — FríoControl Pro</title>
+  <meta name="description" content="Gestión de clientes de FríoControl Pro: registrar, editar, buscar y eliminar clientes del taller.">
+  <meta name="color-scheme" content="light dark">
+  <link rel="icon" href="assets/images/logo.svg" type="image/svg+xml">
+  <script src="assets/js/boot.js"></script>
+  <link rel="stylesheet" href="assets/css/tokens.css">
+  <link rel="stylesheet" href="assets/css/base.css">
+  <link rel="stylesheet" href="assets/css/layout.css">
+  <link rel="stylesheet" href="assets/css/components.css">
+  <script type="module" src="assets/js/page-clientes.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#contenido">Saltar al contenido principal</a>
+
+  <header class="topbar">
+    <a class="brand" href="dashboard.html">
+      <img src="assets/images/logo.svg" alt="" width="36" height="36">
+      <span class="brand__name">FríoControl <span class="brand__accent">Pro</span></span><span class="sr-only">, ir al panel de control</span>
+    </a>
+    <button type="button" class="btn btn--secondary menu-toggle" aria-expanded="false" aria-controls="nav-principal">
+      <svg class="icon" aria-hidden="true" focusable="false"><use href="assets/icons/sprite.svg#i-menu"></use></svg><span data-label>Menú</span>
+    </button>
+    <div class="topbar__actions">
+      <p class="user-chip"><span class="avatar" aria-hidden="true">TD</span><span>Sesión: <strong data-user-name>Usuario</strong></span></p>
+      <button type="button" class="btn btn--secondary btn--sm theme-toggle" data-theme-toggle aria-pressed="false">
+        <svg class="icon icon-moon" aria-hidden="true" focusable="false"><use href="assets/icons/sprite.svg#i-moon"></use></svg><svg class="icon icon-sun" aria-hidden="true" focusable="false"><use href="assets/icons/sprite.svg#i-sun"></use></svg><span>Modo oscuro</span>
+      </button>
+      <button type="button" class="btn btn--ghost btn--sm" data-logout>
+        <svg class="icon" aria-hidden="true" focusable="false"><use href="assets/icons/sprite.svg#i-logout"></use></svg><span>Cerrar sesión</span>
+      </button>
+    </div>
+  </header>
+
+  <div class="app-body">
+    <nav id="nav-principal" class="sidebar" aria-labelledby="nav-titulo">
+      <p class="sidebar__title" id="nav-titulo">Menú principal</p>
+      <ul class="nav-list">
+        <li><a class="nav-link" href="dashboard.html"><svg class="icon" aria-hidden="true" focusable="false"><use href="assets/icons/sprite.svg#i-grid"></use></svg><span>Panel de control</span></a></li>
+        <li><a class="nav-link" href="clientes.html" aria-current="page"><svg class="icon" aria-hidden="true" focusable="false"><use href="assets/icons/sprite.svg#i-users"></use></svg><span>Gestión de clientes</span></a></li>
+        <li><a class="nav-link" href="servicios.html"><svg class="icon" aria-hidden="true" focusable="false"><use href="assets/icons/sprite.svg#i-wrench"></use></svg><span>Registrar servicio</span></a></li>
+        <li><a class="nav-link" href="historial.html"><svg class="icon" aria-hidden="true" focusable="false"><use href="assets/icons/sprite.svg#i-history"></use></svg><span>Historial de servicios</span></a></li>
+      </ul>
+      <p class="sidebar__note">Prototipo académico. Los datos son ficticios y se guardan sólo en este navegador.</p>
+    </nav>
+
+    <div class="app-main">
+      <main id="contenido" class="content" tabindex="-1">
+        <div class="page-header">
+          <div>
+            <h1>Gestión de clientes</h1>
+            <p>Registre, edite, busque y elimine los clientes del taller.</p>
+          </div>
+        </div>
+
+        <div id="avisos" role="status"></div>
+
+        <div class="grid">
+          <section class="card" aria-labelledby="form-titulo">
+            <h2 id="form-titulo">Registrar cliente</h2>
+            <p class="card__desc">Todos los campos son obligatorios.</p>
+
+            <div class="error-summary" id="resumen-errores" tabindex="-1" hidden></div>
+
+            <form id="form-cliente" class="form" novalidate>
+              <input type="hidden" id="cliente-id" name="id">
+              <div class="form-row form-row--2">
+              <div class="field">
+                <label for="nombre">Nombre completo <span class="req">(obligatorio)</span></label>
+                <p class="hint" id="nombre-ayuda">Nombre y apellidos, o razón social de la empresa.</p>
+                <input class="input" type="text" id="nombre" name="nombre" required autocomplete="off" aria-describedby="nombre-ayuda">
+                <p class="field-error" id="nombre-error" hidden></p>
+              </div>
+              <div class="field">
+                <label for="cliente-email">Correo electrónico <span class="req">(obligatorio)</span></label>
+                <p class="hint" id="cliente-email-ayuda">Ejemplo: usuario@correo.com</p>
+                <input class="input" type="email" id="cliente-email" name="email" required autocomplete="off" inputmode="email" spellcheck="false" aria-describedby="cliente-email-ayuda">
+                <p class="field-error" id="cliente-email-error" hidden></p>
+              </div>
+              </div>
+              <div class="form-row form-row--2">
+              <div class="field">
+                <label for="telefono">Teléfono <span class="req">(obligatorio)</span></label>
+                <p class="hint" id="telefono-ayuda">Admite prefijo internacional, espacios y guiones. Ejemplo: +593 99 123 4567.</p>
+                <input class="input" type="tel" id="telefono" name="telefono" required autocomplete="off" aria-describedby="telefono-ayuda">
+                <p class="field-error" id="telefono-error" hidden></p>
+              </div>
+              <div class="field">
+                <label for="direccion">Dirección <span class="req">(obligatorio)</span></label>
+                <p class="hint" id="direccion-ayuda">Calle, número y referencia.</p>
+                <input class="input" type="text" id="direccion" name="direccion" required autocomplete="off" aria-describedby="direccion-ayuda">
+                <p class="field-error" id="direccion-error" hidden></p>
+              </div>
+              </div>
+              <div class="form-actions">
+                <button type="submit" class="btn btn--primary" id="btn-guardar-cliente"><svg class="icon" aria-hidden="true" focusable="false"><use href="assets/icons/sprite.svg#i-user-plus"></use></svg><span data-label>Registrar cliente</span></button>
+                <button type="button" class="btn btn--secondary" id="btn-cancelar-edicion" hidden>Cancelar edición</button>
+              </div>
+            </form>
+          </section>
+
+          <section class="card" aria-labelledby="lista-titulo">
+            <h2 id="lista-titulo">Clientes registrados</h2>
+            <div class="toolbar" role="search" aria-label="Clientes">
+              <div class="field">
+                <label for="buscar-cliente">Buscar clientes</label>
+                <p class="hint" id="buscar-cliente-ayuda">Por nombre, correo, teléfono o dirección. Los resultados se actualizan al escribir.</p>
+                <input class="input" type="search" id="buscar-cliente" aria-describedby="buscar-cliente-ayuda" autocomplete="off">
+              </div>
+            </div>
+            <p class="result-count" id="clientes-conteo" role="status"></p>
+            <div id="clientes-resultados" class="results"></div>
+          </section>
+        </div>
+      </main>
+      <footer class="app-footer">
+        <p>FríoControl Pro · Prototipo académico — Interacción Humano-Computador, Actividad 7 · Datos ficticios</p>
+      </footer>
+    </div>
+  </div>
+</body>
+</html>

@@ -1,0 +1,62 @@
+{
+  "login": {
+    "version": "13.7.0",
+    "fecha": "2026-12-08T05:59:17.139Z",
+    "puntuaciones": {
+      "performance": 100,
+      "accessibility": 100,
+      "best-practices": 100,
+      "seo": 100,
+      "agentic-browsing": 100
+    },
+    "cls": "0"
+  },
+  "dashboard": {
+    "version": "13.7.0",
+    "fecha": "2026-12-08T05:59:27.042Z",
+    "puntuaciones": {
+      "performance": 97,
+      "accessibility": 100,
+      "best-practices": 100,
+      "seo": 91,
+      "agentic-browsing": 94
+    },
+    "cls": "0.107"
+  },
+  "clientes": {
+    "version": "13.7.0",
+    "fecha": "2026-12-08T05:59:36.610Z",
+    "puntuaciones": {
+      "performance": 99,
+      "accessibility": 100,
+      "best-practices": 100,
+      "seo": 91,
+      "agentic-browsing": 97
+    },
+    "cls": "0.082"
+  },
+  "servicios": {
+    "version": "13.7.0",
+    "fecha": "2026-12-08T05:59:46.189Z",
+    "puntuaciones": {
+      "performance": 100,
+      "accessibility": 100,
+      "best-practices": 100,
+      "seo": 91,
+      "agentic-browsing": 100
+    },
+    "cls": "0.002"
+  },
+  "historial": {
+    "version": "13.7.0",
+    "fecha": "2026-12-08T05:59:55.733Z",
+    "puntuaciones": {
+      "performance": 94,
+      "accessibility": 100,
+      "best-practices": 100,
+      "seo": 91,
+      "agentic-browsing": 87
+    },
+    "cls": "0.155"
+  }
+}

@@ -1,0 +1,422 @@
+{
+  "axe": {
+    "estados": 30,
+    "violaciones": 0,
+    "aprobadas": 1346,
+    "incompletas": 0,
+    "version": "4.14.1"
+  },
+  "pruebas": {
+    "total": 56,
+    "aprobadas": 56,
+    "fallidas": 0,
+    "duracion": 17392.23,
+    "version": "1.65.2",
+    "inicio": "2026-12-08T06:02:52.532Z",
+    "filas": [
+      {
+        "file": "a11y.spec.js",
+        "title": "25 · inicio de sesión (inicial y con errores) [light]",
+        "status": "passed",
+        "ms": 1817
+      },
+      {
+        "file": "a11y.spec.js",
+        "title": "25 · panel de control [light]",
+        "status": "passed",
+        "ms": 2433
+      },
+      {
+        "file": "a11y.spec.js",
+        "title": "25 · clientes: listado, errores, éxito, sin resultados y diálogo [light]",
+        "status": "passed",
+        "ms": 7023
+      },
+      {
+        "file": "a11y.spec.js",
+        "title": "25 · servicios: formulario, errores y registro correcto [light]",
+        "status": "passed",
+        "ms": 4988
+      },
+      {
+        "file": "a11y.spec.js",
+        "title": "25 · historial: listado, filtro vacío y diálogo de detalle [light]",
+        "status": "passed",
+        "ms": 4639
+      },
+      {
+        "file": "a11y.spec.js",
+        "title": "25 · vista móvil con menú abierto (375 px) [light]",
+        "status": "passed",
+        "ms": 3080
+      },
+      {
+        "file": "a11y.spec.js",
+        "title": "25 · inicio de sesión (inicial y con errores) [dark]",
+        "status": "passed",
+        "ms": 1825
+      },
+      {
+        "file": "a11y.spec.js",
+        "title": "25 · panel de control [dark]",
+        "status": "passed",
+        "ms": 2652
+      },
+      {
+        "file": "a11y.spec.js",
+        "title": "25 · clientes: listado, errores, éxito, sin resultados y diálogo [dark]",
+        "status": "passed",
+        "ms": 6494
+      },
+      {
+        "file": "a11y.spec.js",
+        "title": "25 · servicios: formulario, errores y registro correcto [dark]",
+        "status": "passed",
+        "ms": 4741
+      },
+      {
+        "file": "a11y.spec.js",
+        "title": "25 · historial: listado, filtro vacío y diálogo de detalle [dark]",
+        "status": "passed",
+        "ms": 4351
+      },
+      {
+        "file": "a11y.spec.js",
+        "title": "25 · vista móvil con menú abierto (375 px) [dark]",
+        "status": "passed",
+        "ms": 2814
+      },
+      {
+        "file": "a11y.spec.js",
+        "title": "26 · contraste de los tokens en ambos temas (cálculo WCAG)",
+        "status": "passed",
+        "ms": 3
+      },
+      {
+        "file": "a11y.spec.js",
+        "title": "26 · axe color-contrast sobre todas las vistas renderizadas [light]",
+        "status": "passed",
+        "ms": 4521
+      },
+      {
+        "file": "a11y.spec.js",
+        "title": "26 · axe color-contrast sobre todas las vistas renderizadas [dark]",
+        "status": "passed",
+        "ms": 4806
+      },
+      {
+        "file": "auth.spec.js",
+        "title": "01 · inicia sesión con credenciales válidas",
+        "status": "passed",
+        "ms": 1181
+      },
+      {
+        "file": "auth.spec.js",
+        "title": "02 · muestra errores con campos vacíos y mueve el foco al resumen",
+        "status": "passed",
+        "ms": 502
+      },
+      {
+        "file": "auth.spec.js",
+        "title": "03 · valida el formato del correo y conserva lo escrito",
+        "status": "passed",
+        "ms": 420
+      },
+      {
+        "file": "auth.spec.js",
+        "title": "03b · informa de credenciales incorrectas sin bloquear",
+        "status": "passed",
+        "ms": 1106
+      },
+      {
+        "file": "auth.spec.js",
+        "title": "04 · muestra y oculta la contraseña con nombre accesible actualizado",
+        "status": "passed",
+        "ms": 322
+      },
+      {
+        "file": "auth.spec.js",
+        "title": "04b · admite pegar credenciales y autocompletado (3.3.8)",
+        "status": "passed",
+        "ms": 1212
+      },
+      {
+        "file": "auth.spec.js",
+        "title": "23 · cierra la sesión y protege las vistas internas",
+        "status": "passed",
+        "ms": 1476
+      },
+      {
+        "file": "clientes.spec.js",
+        "title": "06 · registra un cliente nuevo y lo muestra en el listado",
+        "status": "passed",
+        "ms": 1678
+      },
+      {
+        "file": "clientes.spec.js",
+        "title": "06b · valida el formulario de clientes con mensajes específicos",
+        "status": "passed",
+        "ms": 2366
+      },
+      {
+        "file": "clientes.spec.js",
+        "title": "07 · edita un cliente existente",
+        "status": "passed",
+        "ms": 1727
+      },
+      {
+        "file": "clientes.spec.js",
+        "title": "08 · busca clientes y muestra el estado sin resultados",
+        "status": "passed",
+        "ms": 1675
+      },
+      {
+        "file": "clientes.spec.js",
+        "title": "09 · elimina un cliente sólo tras confirmar (Cancelar / Escape / Confirmar)",
+        "status": "passed",
+        "ms": 2237
+      },
+      {
+        "file": "historial.spec.js",
+        "title": "13 · filtra por estado y por texto, con estado sin resultados",
+        "status": "passed",
+        "ms": 2306
+      },
+      {
+        "file": "historial.spec.js",
+        "title": "13b · el acceso rápido abre el historial filtrado",
+        "status": "passed",
+        "ms": 2398
+      },
+      {
+        "file": "historial.spec.js",
+        "title": "14 · consulta el detalle y cambia el estado de un servicio",
+        "status": "passed",
+        "ms": 2632
+      },
+      {
+        "file": "historial.spec.js",
+        "title": "14b · elimina un servicio tras confirmar",
+        "status": "passed",
+        "ms": 2100
+      },
+      {
+        "file": "historial.spec.js",
+        "title": "22 · los diálogos funcionan con teclado: foco inicial, Tab contenido, Escape y retorno del foco",
+        "status": "passed",
+        "ms": 2341
+      },
+      {
+        "file": "navegacion.spec.js",
+        "title": "05 · navega entre todas las vistas desde el menú principal",
+        "status": "passed",
+        "ms": 2336
+      },
+      {
+        "file": "navegacion.spec.js",
+        "title": "19 · recorre la interfaz con Tab / Shift+Tab en orden lógico",
+        "status": "passed",
+        "ms": 2257
+      },
+      {
+        "file": "navegacion.spec.js",
+        "title": "20 · el enlace «Saltar al contenido principal» lleva el foco a <main>",
+        "status": "passed",
+        "ms": 1655
+      },
+      {
+        "file": "navegacion.spec.js",
+        "title": "21 · el foco es visible (contorno ≥ 2 px) y no queda oculto",
+        "status": "passed",
+        "ms": 1669
+      },
+      {
+        "file": "navegacion.spec.js",
+        "title": "21b · el menú móvil funciona con teclado y Escape lo cierra",
+        "status": "passed",
+        "ms": 1398
+      },
+      {
+        "file": "responsive.spec.js",
+        "title": "28 · con prefers-reduced-motion se desactivan transiciones y animaciones",
+        "status": "passed",
+        "ms": 1352
+      },
+      {
+        "file": "responsive.spec.js",
+        "title": "28b · sin la preferencia, las transiciones son breves (≤ 150 ms)",
+        "status": "passed",
+        "ms": 297
+      },
+      {
+        "file": "responsive.spec.js",
+        "title": "24 · sin desplazamiento horizontal y objetivos táctiles adecuados a 320 px",
+        "status": "passed",
+        "ms": 2211
+      },
+      {
+        "file": "responsive.spec.js",
+        "title": "24 · sin desplazamiento horizontal y objetivos táctiles adecuados a 375 px",
+        "status": "passed",
+        "ms": 2217
+      },
+      {
+        "file": "responsive.spec.js",
+        "title": "24 · sin desplazamiento horizontal y objetivos táctiles adecuados a 390 px",
+        "status": "passed",
+        "ms": 1982
+      },
+      {
+        "file": "responsive.spec.js",
+        "title": "24 · sin desplazamiento horizontal y objetivos táctiles adecuados a 768 px",
+        "status": "passed",
+        "ms": 2043
+      },
+      {
+        "file": "responsive.spec.js",
+        "title": "24 · sin desplazamiento horizontal y objetivos táctiles adecuados a 1024 px",
+        "status": "passed",
+        "ms": 2196
+      },
+      {
+        "file": "responsive.spec.js",
+        "title": "24 · sin desplazamiento horizontal y objetivos táctiles adecuados a 1440 px",
+        "status": "passed",
+        "ms": 2254
+      },
+      {
+        "file": "responsive.spec.js",
+        "title": "24b · en móvil el historial se presenta como tarjetas y en escritorio amplio como tabla",
+        "status": "passed",
+        "ms": 1482
+      },
+      {
+        "file": "responsive.spec.js",
+        "title": "27 · texto al 200 % y reajuste equivalente a 320 px sin pérdida de contenido",
+        "status": "passed",
+        "ms": 2547
+      },
+      {
+        "file": "servicios.spec.js",
+        "title": "10 · registra una orden de servicio completa",
+        "status": "passed",
+        "ms": 1979
+      },
+      {
+        "file": "servicios.spec.js",
+        "title": "11 · impide registrar servicios incompletos y señala cada campo",
+        "status": "passed",
+        "ms": 2142
+      },
+      {
+        "file": "servicios.spec.js",
+        "title": "12 · los datos persisten después de recargar",
+        "status": "passed",
+        "ms": 2736
+      },
+      {
+        "file": "servicios.spec.js",
+        "title": "12b · reutiliza el equipo anterior del cliente (entrada redundante 3.3.7)",
+        "status": "passed",
+        "ms": 1813
+      },
+      {
+        "file": "servicios.spec.js",
+        "title": "15 · el panel de control se actualiza con los nuevos registros",
+        "status": "passed",
+        "ms": 2735
+      },
+      {
+        "file": "tema.spec.js",
+        "title": "18b · sin preferencia guardada respeta prefers-color-scheme",
+        "status": "passed",
+        "ms": 348
+      },
+      {
+        "file": "tema.spec.js",
+        "title": "16 · activa el modo oscuro",
+        "status": "passed",
+        "ms": 1471
+      },
+      {
+        "file": "tema.spec.js",
+        "title": "17 · vuelve al modo claro",
+        "status": "passed",
+        "ms": 1386
+      },
+      {
+        "file": "tema.spec.js",
+        "title": "18 · el tema elegido persiste entre vistas, recargas y en el inicio de sesión",
+        "status": "passed",
+        "ms": 1597
+      }
+    ]
+  },
+  "lighthouse": {
+    "login": {
+      "url": "http://127.0.0.1:8080/index.html",
+      "version": "13.7.0",
+      "fecha": "2026-12-08T06:01:46.249Z",
+      "puntuaciones": {
+        "performance": 100,
+        "accessibility": 100,
+        "best-practices": 100,
+        "seo": 100,
+        "agentic-browsing": 100
+      },
+      "fallidas": []
+    },
+    "dashboard": {
+      "url": "http://127.0.0.1:8080/dashboard.html",
+      "version": "13.7.0",
+      "fecha": "2026-12-08T06:01:56.112Z",
+      "puntuaciones": {
+        "performance": 100,
+        "accessibility": 100,
+        "best-practices": 100,
+        "seo": 100,
+        "agentic-browsing": 100
+      },
+      "fallidas": []
+    },
+    "clientes": {
+      "url": "http://127.0.0.1:8080/clientes.html",
+      "version": "13.7.0",
+      "fecha": "2026-12-08T06:02:05.772Z",
+      "puntuaciones": {
+        "performance": 100,
+        "accessibility": 100,
+        "best-practices": 100,
+        "seo": 100,
+        "agentic-browsing": 100
+      },
+      "fallidas": []
+    },
+    "servicios": {
+      "url": "http://127.0.0.1:8080/servicios.html",
+      "version": "13.7.0",
+      "fecha": "2026-12-08T06:02:15.434Z",
+      "puntuaciones": {
+        "performance": 100,
+        "accessibility": 100,
+        "best-practices": 100,
+        "seo": 100,
+        "agentic-browsing": 100
+      },
+      "fallidas": []
+    },
+    "historial": {
+      "url": "http://127.0.0.1:8080/historial.html",
+      "version": "13.7.0",
+      "fecha": "2026-12-08T06:02:24.999Z",
+      "puntuaciones": {
+        "performance": 100,
+        "accessibility": 100,
+        "best-practices": 100,
+        "seo": 100,
+        "agentic-browsing": 100
+      },
+      "fallidas": []
+    }
+  }
+}

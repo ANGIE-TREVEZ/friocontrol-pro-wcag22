@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Iniciar sesión — FríoControl Pro</title>
+  <meta name="description" content="Prototipo académico accesible para la gestión de servicios técnicos de refrigeración, climatización y electrodomésticos.">
+  <meta name="color-scheme" content="light dark">
+  <link rel="icon" href="assets/images/logo.svg" type="image/svg+xml">
+  <script src="assets/js/boot.js"></script>
+  <link rel="stylesheet" href="assets/css/tokens.css">
+  <link rel="stylesheet" href="assets/css/base.css">
+  <link rel="stylesheet" href="assets/css/layout.css">
+  <link rel="stylesheet" href="assets/css/components.css">
+  <script type="module" src="assets/js/page-login.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#contenido">Saltar al contenido principal</a>
+
+  <div class="auth">
+    <aside class="auth__hero" aria-labelledby="hero-titulo">
+      <h2 id="hero-titulo">Gestione sus servicios técnicos de refrigeración en un solo lugar</h2>
+      <p>FríoControl Pro centraliza clientes, equipos y órdenes de servicio para talleres de refrigeración, climatización y electrodomésticos.</p>
+      <ul>
+        <li>Registro de clientes y órdenes de servicio.</li>
+        <li>Seguimiento del estado de cada trabajo.</li>
+        <li>Interfaz diseñada según las pautas WCAG 2.2.</li>
+      </ul>
+      <img src="assets/images/ilustracion-tecnico.svg" alt="" width="420" height="300">
+    </aside>
+
+    <main id="contenido" class="auth__panel" tabindex="-1">
+      <div class="auth__card">
+        <header class="auth__top">
+          <img class="auth__logo" src="assets/images/logo.svg" alt="Logotipo de FríoControl Pro: copo de nieve blanco sobre fondo azul" width="56" height="56">
+          <button type="button" class="btn btn--secondary btn--sm theme-toggle" data-theme-toggle aria-pressed="false">
+            <svg class="icon icon-moon" aria-hidden="true" focusable="false"><use href="assets/icons/sprite.svg#i-moon"></use></svg>
+            <svg class="icon icon-sun" aria-hidden="true" focusable="false"><use href="assets/icons/sprite.svg#i-sun"></use></svg>
+            <span>Modo oscuro</span>
+          </button>
+        </header>
+
+        <h1>Iniciar sesión</h1>
+        <p class="auth__lead">Acceda a <strong>FríoControl Pro</strong> con su correo electrónico y contraseña.</p>
+
+        <div id="avisos" role="status"></div>
+
+        <div class="error-summary" id="resumen-errores" tabindex="-1" hidden></div>
+
+        <form id="form-login" class="form" novalidate>
+          <div class="field">
+            <label for="email">Correo electrónico <span class="req">(obligatorio)</span></label>
+            <p class="hint" id="email-ayuda">Ejemplo: usuario@correo.com</p>
+            <input class="input" type="email" id="email" name="email" autocomplete="username" inputmode="email" spellcheck="false" required aria-describedby="email-ayuda">
+            <p class="field-error" id="email-error" hidden></p>
+          </div>
+
+          <div class="field">
+            <label for="password">Contraseña <span class="req">(obligatorio)</span></label>
+            <div class="input-group">
+              <input class="input" type="password" id="password" name="password" autocomplete="current-password" required>
+              <button type="button" class="btn btn--secondary" id="toggle-password" aria-controls="password">
+                <svg class="icon" aria-hidden="true" focusable="false"><use href="assets/icons/sprite.svg#i-eye"></use></svg>
+                <span data-label>Mostrar</span><span class="sr-only"> contraseña</span>
+              </button>
+            </div>
+            <p class="field-error" id="password-error" hidden></p>
+          </div>
+
+          <button type="submit" class="btn btn--primary btn--block" id="btn-login">
+            <span data-label>Iniciar sesión</span>
+          </button>
+        </form>
+
+        <section class="demo-box" aria-labelledby="demo-titulo">
+          <h2 id="demo-titulo">
+            <svg class="icon" aria-hidden="true" focusable="false"><use href="assets/icons/sprite.svg#i-key"></use></svg>
+            Credenciales de demostración
+          </h2>
+          <p class="hint">Prototipo académico: la autenticación es simulada y no se envían datos a ningún servidor.</p>
+          <dl>
+            <dt>Correo:</dt><dd>tecnico@friocontrol.demo</dd>
+            <dt>Contraseña:</dt><dd>Demo2026!</dd>
+          </dl>
+          <button type="button" class="btn btn--secondary btn--sm" id="usar-demo">
+            <svg class="icon" aria-hidden="true" focusable="false"><use href="assets/icons/sprite.svg#i-copy"></use></svg>
+            Rellenar con las credenciales de demostración
+          </button>
+        </section>
+
+        <footer class="auth__footer">
+          <p>FríoControl Pro · Prototipo académico — Interacción Humano-Computador, Actividad 7. Todos los datos son ficticios.</p>
+        </footer>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

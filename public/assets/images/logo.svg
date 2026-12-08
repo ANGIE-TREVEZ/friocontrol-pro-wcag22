@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-labelledby="t">
+  <title id="t">FríoControl Pro</title>
+  <defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0b5cad"/><stop offset="1" stop-color="#0a2540"/></linearGradient></defs>
+  <rect width="64" height="64" rx="14" fill="url(#g)"/>
+  <g fill="none" stroke="#ffffff" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M32 12v40M14.7 22l34.6 20M14.7 42l34.6-20"/>
+    <path d="M26 15l6 5 6-5M26 49l6-5 6 5M15 29l7-2-2-7M49 35l-7 2 2 7M15 35l7 2-2 7M49 29l-7-2 2-7"/>
+  </g>
+  <circle cx="32" cy="32" r="5" fill="#8cc4ff"/>
+</svg>

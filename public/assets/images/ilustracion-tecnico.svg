@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 300" aria-hidden="true">
+  <!-- Ilustración decorativa: panel de control de un equipo de climatización -->
+  <rect x="20" y="30" width="380" height="240" rx="18" fill="#ffffff" fill-opacity=".1" stroke="#ffffff" stroke-opacity=".35" stroke-width="2"/>
+  <rect x="44" y="56" width="160" height="96" rx="12" fill="#ffffff" fill-opacity=".14"/>
+  <text x="62" y="96" fill="#ffffff" font-family="system-ui,sans-serif" font-size="16" font-weight="600">Temperatura</text>
+  <text x="62" y="134" fill="#ffffff" font-family="system-ui,sans-serif" font-size="34" font-weight="800">4,0 °C</text>
+  <rect x="220" y="56" width="156" height="96" rx="12" fill="#ffffff" fill-opacity=".14"/>
+  <polyline points="236,130 262,112 286,122 312,92 336,104 360,80" fill="none" stroke="#8cc4ff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="44" y="168" width="332" height="18" rx="9" fill="#ffffff" fill-opacity=".14"/>
+  <rect x="44" y="168" width="230" height="18" rx="9" fill="#8cc4ff"/>
+  <g fill="#ffffff" fill-opacity=".2"><rect x="44" y="204" width="100" height="44" rx="10"/><rect x="160" y="204" width="100" height="44" rx="10"/><rect x="276" y="204" width="100" height="44" rx="10"/></g>
+  <g stroke="#ffffff" stroke-width="3" stroke-linecap="round" fill="none"><path d="M94 214v24M84 220l20 12M84 232l20-12"/><circle cx="210" cy="226" r="10"/><path d="M314 226l8 8 16-16"/></g>
+</svg>

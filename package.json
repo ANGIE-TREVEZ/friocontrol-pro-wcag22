@@ -1,0 +1,22 @@
+{
+  "name": "friocontrol-pro-wcag22",
+  "version": "1.0.0",
+  "description": "Prototipo front-end accesible (WCAG 2.2) para la gestión de servicios técnicos de refrigeración — Actividad 7, Interacción Humano-Computador.",
+  "private": true,
+  "scripts": {
+    "start": "node scripts/serve.js",
+    "test": "playwright test --project=chromium",
+    "test:report": "playwright show-report",
+    "contrast": "node scripts/contrast.js",
+    "evidence": "playwright test tests/evidence.spec.js --project=evidence",
+    "report": "node scripts/build-report.js",
+    "lint:html": "html-validate public/*.html",
+    "test:all": "npm run lint:html && npm run contrast && playwright test --project=chromium"
+  },
+  "license": "MIT",
+  "devDependencies": {
+    "@axe-core/playwright": "^4.14.1",
+    "@playwright/test": "^1.65.2",
+    "html-validate": "^11.27.0"
+  }
+}
