@@ -44,6 +44,18 @@ const SKIP = { 'ngrok-skip-browser-warning': '1' };
   await page.waitForTimeout(600);
   const shotDash = await page.screenshot();
 
+  // Las cinco vistas deben cargar por la URL pública (con la sesión de demostración iniciada).
+  const vistas = { 'index.html': null, 'dashboard.html': null, 'clientes.html': null, 'servicios.html': null, 'historial.html': null };
+  for (const v of Object.keys(vistas)) {
+    if (v === 'index.html') { vistas[v] = (await fetch(url + '/index.html', { headers: SKIP })).status; continue; }
+    const r = await page.goto(`${url}/${v}`);
+    await page.waitForLoadState('networkidle');
+    const h1 = await page.locator('h1').first().textContent();
+    vistas[v] = `${r.status()} · «${h1.trim()}»`;
+  }
+  console.log('Vistas por la URL pública:', vistas);
+  await page.goto(url + '/dashboard.html');
+
   // Composición: la captura real del navegador con una barra que indica la URL realmente visitada.
   const b64 = (buf) => 'data:image/png;base64,' + buf.toString('base64');
   const composed = await browser.newPage({ viewport: { width: 1480, height: 1060 } });
@@ -63,7 +75,8 @@ const SKIP = { 'ngrok-skip-browser-warning': '1' };
     const insp = await browser.newPage({ viewport: { width: 1440, height: 900 } });
     await insp.goto('http://127.0.0.1:4040/inspect/http', { timeout: 10000 });
     await insp.waitForTimeout(1500);
-    await insp.screenshot({ path: path.join(EV, '41-ngrok-inspector.png') });
+    // No se guarda: el inspector muestra la IP pública del equipo (dato personal).
+    void insp;
   } catch (e) {
     console.log('Inspector no capturado:', e.message);
   }
@@ -74,5 +87,5 @@ const SKIP = { 'ngrok-skip-browser-warning': '1' };
   datos.ngrokUrl = url + '/';
   datos.ngrokVerificado = verificado.toLocaleString('es', { dateStyle: 'long', timeStyle: 'short' });
   fs.writeFileSync(datosPath, JSON.stringify(datos, null, 2) + '\n');
-  console.log('Evidencias: 39-despliegue-ngrok.png, 40-despliegue-ngrok-panel.png, 41-ngrok-inspector.png');
+  console.log('Evidencias: 39-despliegue-ngrok.png, 40-despliegue-ngrok-panel.png');
 })().catch((e) => { console.error('ERROR:', e.message); process.exit(1); });

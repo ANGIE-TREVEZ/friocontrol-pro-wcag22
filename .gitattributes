@@ -1,0 +1,6 @@
+# Archivos que se conservan en el repositorio pero no entran en el ZIP de entrega
+# (git archive, scripts/empaquetar.sh): el informe definitivo se entrega como PDF aparte
+# y la versión anterior del informe tenía datos académicos pendientes.
+informes/Informe_Actividad_7.docx export-ignore
+informes/Informe_Actividad_7.pdf export-ignore
+informes/Actividad_7_Angie_Travez.pdf export-ignore

@@ -1,11 +1,13 @@
 {
-  "universidad": null,
-  "facultad": null,
-  "integrantes": [],
-  "docente": null,
+  "universidad": "Universidad Técnica de Manabí",
+  "facultad": "Facultad de Ciencias Informáticas — Tecnologías de la Información en Línea",
+  "integrantes": [
+    "Angie Julieth Travez Muñoz"
+  ],
+  "docente": "Ing. Wilson Intriago",
   "logoUniversidad": null,
-  "fecha": "Diciembre de 2026",
-  "repoUrl": "https://github.com/MOLINA123/friocontrol-pro-wcag22",
-  "ngrokUrl": null,
-  "ngrokVerificado": null
+  "fecha": "8 de diciembre de 2026",
+  "repoUrl": "https://github.com/ANGIE-TREVEZ/friocontrol-pro-wcag22",
+  "ngrokUrl": "https://egging-calamari-cheese.ngrok-free.dev/",
+  "ngrokVerificado": "8 de diciembre de 2026, 22:37"
 }

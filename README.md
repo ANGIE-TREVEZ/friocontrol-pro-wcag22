@@ -43,7 +43,7 @@ La matriz completa está en [`informes/Matriz_WCAG_22.md`](informes/Matriz_WCAG_
 ## Instalación
 
 ```bash
-git clone https://github.com/MOLINA123/friocontrol-pro-wcag22.git
+git clone https://github.com/ANGIE-TREVEZ/friocontrol-pro-wcag22.git
 cd friocontrol-pro-wcag22
 npm install
 npx playwright install chromium
@@ -67,7 +67,8 @@ npm run contrast     # cálculo de contraste de los tokens → informes/Contrast
 npm run test:all     # las tres anteriores
 npm run evidence     # vuelve a generar las capturas de evidencias/
 npm run test:report  # abre el informe HTML de Playwright
-npm run report       # regenera el informe PDF y DOCX (requiere pandoc)
+python3 scripts/build_informe_utm.py  # informe final con la plantilla institucional (requiere LibreOffice
+                                      # y la plantilla Actividad_6.docx, que no se versiona)
 bash scripts/empaquetar.sh  # crea el ZIP de entrega en entregables/
 ```
 
@@ -89,10 +90,13 @@ Los resultados detallados están en [`informes/Resultados_Pruebas.md`](informes/
 4. En otra terminal, abra el túnel: `ngrok http 8080`
 5. Comparta la URL `https://….ngrok-free.app` (o similar) que muestra ngrok.
 
+Para que la URL no cambie al reiniciar, reclame el dominio estático gratuito en el panel de ngrok (*Domains*) y úselo: `ngrok http 8080 --url=https://SU-DOMINIO.ngrok-free.app`.
+
 Alternativa automatizada (deja ambos procesos en segundo plano, aunque se cierre la terminal):
 
 ```bash
 bash scripts/desplegar.sh            # inicia servidor + túnel y muestra la URL pública
+NGROK_DOMAIN=SU-DOMINIO.ngrok-free.app bash scripts/desplegar.sh   # igual, con dominio fijo
 node scripts/ngrok-evidence.js       # verifica la URL y genera las capturas de evidencia
 bash scripts/desplegar.sh detener    # detiene ambos procesos
 ```
@@ -121,7 +125,7 @@ GUION_PRESENTACION.md
 - Los datos viven en `localStorage` del navegador: no se comparten entre dispositivos y se pierden al borrar los datos del sitio.
 - Sin backend, sin base de datos y sin control de concurrencia.
 - Pruebas automatizadas sólo en Chromium; no se ha probado con lectores de pantalla reales (NVDA, JAWS, VoiceOver, Orca), que se recomienda como verificación manual.
-- El plan gratuito de ngrok cambia la URL al reiniciar el túnel y muestra una página intermedia de aviso.
+- Con el plan gratuito de ngrok, la URL aleatoria cambia al reiniciar el túnel (salvo que se use el dominio estático gratuito) y se muestra una página intermedia de aviso.
 
 ## Licencia
 

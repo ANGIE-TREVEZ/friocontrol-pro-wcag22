@@ -27,3 +27,6 @@ Thumbs.db
 
 # Lighthouse: se versionan los informes HTML; los JSON en bruto se regeneran
 informes/lighthouse/*.report.json
+
+# Plantilla institucional de otra actividad (solo referencia local)
+Actividad_6.docx

@@ -1,6 +1,6 @@
 # Análisis de contraste (WCAG 1.4.3 y 1.4.11)
 
-Generado automáticamente con `node scripts/contrast.js` el 8/12/2026, 1:02:51 a partir de `public/assets/css/tokens.css`.
+Generado automáticamente con `node scripts/contrast.js` el 8/12/2026, 22:11:39 a partir de `public/assets/css/tokens.css`.
 Fórmula de luminancia relativa y relación de contraste de WCAG 2.2.
 
 | Tema | Elemento | Primer plano | Fondo | Relación | Mínimo | Criterio | Resultado |
